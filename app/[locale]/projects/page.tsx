@@ -67,6 +67,22 @@ export default function ProjectsPage() {
                 bold: (chunks) => <strong>{chunks}</strong>
               })}
             </p>
+            <br />
+            <p>
+              <strong>
+                {t("section2.projects.shoppingListApp.stateOfProgressHeading")}
+              </strong>
+            </p>
+            <p>
+              {t.rich("section2.projects.shoppingListApp.stateOfProgress1", {
+                bold: (chunks) => <strong>{chunks}</strong>
+              })}
+            </p>
+            <p>
+              {t.rich("section2.projects.shoppingListApp.stateOfProgress2", {
+                bold: (chunks) => <strong>{chunks}</strong>
+              })}
+            </p>
             <strong> 
             <ProjLink href={t("section2.projects.shoppingListApp.codebaseURL")}>
               {t("section2.projects.shoppingListApp.codebaseText")}

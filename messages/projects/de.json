@@ -125,7 +125,10 @@
         ],
         "desc4": "Ein großer Teil der Entwicklungsarbeit findet unterhalb der Benutzeroberfläche statt: bei der Konzeption zuverlässiger Datenstrukturen und der Entwicklung der Geschäftslogik für Familienmitgliedschaften, Benutzeridentitäten, Berechtigungen und die individuelle Verantwortung für Einkäufe. Besonderes Augenmerk gilt der Datenintegrität, Sicherheit und Wartbarkeit, ohne dass die zugrunde liegende Komplexität die Bedienung unnötig erschwert.",
         "desc5": "Ich bin für die Anwendungsarchitektur, Datenstrukturen, Geschäftslogik, Implementierung und Regressionstests verantwortlich und arbeite dabei mit einer Person, die manuelle Tests durchführt und einer UX-Spezialistin zusammen, um das Produkt kontinuierlich zu verbessern.",
-        "desc6": "Langfristig soll die Anwendung zu einem vollwertigen mobilen Produkt weiterentwickelt werden, möglicherweise mit React Native oder Flutter, wobei die Einfachheit des ursprünglichen Konzepts erhalten bleiben soll."
+        "desc6": "Langfristig soll die Anwendung zu einem vollwertigen mobilen Produkt weiterentwickelt werden, möglicherweise mit React Native oder Flutter, wobei die Einfachheit des ursprünglichen Konzepts erhalten bleiben soll.",
+        "stateOfProgressHeading": "Aktueller Entwicklungsstand",
+        "stateOfProgress1": "Derzeit arbeiten wir daran, eine flexiblere Client-Server-Architektur für das Projekt zu schaffen. Ich entwickle eine Reihe von REST-APIs, über die die Daten und die Geschäftslogik der Anwendung über eine JSON-Schnittstelle zugänglich gemacht werden. Zunächst sollen diese APIs das bestehende, auf Django-Templates basierende Frontend bedienen, perspektivisch aber auch die Anbindung einer vollwertigen mobilen App-Architektur ermöglichen.",
+        "stateOfProgress2": "Der nächste konkrete Schritt besteht darin, eine dedizierte React-Native-Entwicklungsumgebung einzurichten und mit der Entwicklung eines ersten, bewusst schlank gehaltenen mobilen Frontends zu beginnen, das mit diesen APIs kommuniziert. Die Android-Studio-Entwicklungsumgebung ist bereits eingerichtet."
       },
       "wearableDeviceTest": {
         "name": "Backend-Prototyp für die Synchronisierung von Wearable-Daten",

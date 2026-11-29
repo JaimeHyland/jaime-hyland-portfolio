@@ -126,7 +126,10 @@
         ],
         "desc4": "A large part of the development lies beneath the interface: designing reliable data structures and business logic to handle family membership, account identity, permissions and individual basket ownership. Particular attention is given to data integrity, security and maintainability, without allowing the underlying complexity to make the application difficult to use.",
         "desc5": "I am responsible for the application architecture, data structures, business logic, implementation and regression testing, working with a manual tester and UX specialist to refine and improve the product.",
-        "desc6": "The longer-term vision is to extend the application into a fully-fledged mobile product, potentially using React Native or Flutter, while retaining the simplicity of the original concept."
+        "desc6": "The longer-term vision is to extend the application into a fully-fledged mobile product, potentially using React Native or Flutter, while retaining the simplicity of the original concept.",
+        "stateOfProgressHeading": "Current state of progress",
+        "stateOfProgress1": "The stage we're currently at with the project is the task of creating a more flexible client-server architecture for it. I'm developing a suite of REST APIs to expose the application's data and business logic via a JSON interface, initially to serve the existing Django-template-based frontend, but with a view to being able to hitch it to a fully-fledged mobile app architecture.",
+        "stateOfProgress2": "The next immediate step is to begin building an initial, deliberately lightweight React Native mobile frontend to interact with these APIs. The Android Studio development environment is already set up."
       },
       "wearableDeviceTest": {
         "name": "Wearable device backend POC",

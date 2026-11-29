@@ -125,8 +125,11 @@
         ],
         "desc4": "Una parte importante del desarrollo se encuentra bajo la interfaz: el diseño de estructuras de datos fiables y de la lógica de negocio necesaria para gestionar la pertenencia a familias, la identidad de las cuentas, los permisos y la gestión individual de las cestas. Se presta especial atención a la integridad de los datos, la seguridad y la facilidad de mantenimiento, sin permitir que la complejidad subyacente dificulte el uso de la aplicación.",
         "desc5": "Soy responsable de la arquitectura de la aplicación, las estructuras de datos, la lógica de negocio, la implementación y las pruebas de regresión. Trabajo junto con una persona encargada de las pruebas manuales y una especialista en UX para perfeccionar y mejorar el producto.",
-        "desc6": "La visión a largo plazo es ampliar la aplicación hasta convertirla en un producto móvil completo, posiblemente utilizando React Native o Flutter, manteniendo al mismo tiempo la sencillez del concepto original."
-      },
+        "desc6": "La visión a largo plazo es ampliar la aplicación hasta convertirla en un producto móvil completo, posiblemente utilizando React Native o Flutter, manteniendo al mismo tiempo la sencillez del concepto original.",
+        "stateOfProgressHeading": "Estado actual del proyecto",
+        "stateOfProgress1": "En esta fase estamos trabajando para crear una arquitectura cliente-servidor más flexible para el proyecto. Estoy desarrollando un conjunto de API REST que expongan los datos y la lógica de negocio de la aplicación a través de una interfaz JSON. Inicialmente, estas API darán servicio al frontend actual basado en plantillas de Django, pero con vistas a poder conectarlo también a una arquitectura de aplicación móvil plenamente desarrollada.",
+        "stateOfProgress2": "El siguiente paso inmediato es configurar un entorno de desarrollo específico para React Native y comenzar a construir un primer frontend móvil, deliberadamente ligero, que interactúe con estas API. El entorno de desarrollo de Android Studio ya está configurado."
+},
       "wearableDeviceTest": {
         "name": "Prototipo de backend para sincronización de datos de dispositivos wearables",
         "codebaseText": "Repositorio de GitHub",
