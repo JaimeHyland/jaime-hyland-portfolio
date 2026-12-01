@@ -29,10 +29,10 @@ type HeaderProps = {
     const [mobileDownloadsOpen, setMobileDownloadsOpen] = useState(false);
 
     const desktopDownloadRef = useRef<HTMLDivElement>(null);
-    const desktopDownloadToggleRef = useRef<HTMLSpanElement>(null);
+    const desktopDownloadToggleRef = useRef<HTMLButtonElement>(null);
 
     const mobileNavRef = useRef<HTMLDivElement>(null);
-    const mobileDownloadRef = useRef<HTMLDivElement>(null);
+    const mobileDownloadToggleRef = useRef<HTMLButtonElement>(null);
     const mobileToggleRef = useRef<HTMLButtonElement>(null);
     
 
@@ -45,9 +45,7 @@ type HeaderProps = {
       // ------------------------------------
       if (
         desktopDownloadRef.current &&
-        desktopDownloadToggleRef.current &&
-        !desktopDownloadRef.current.contains(target) &&
-        !desktopDownloadToggleRef.current.contains(target)
+        !desktopDownloadRef.current.contains(target)
       ) {
         setDesktopDownloadsOpen(false);
       }
@@ -83,6 +81,14 @@ type HeaderProps = {
 
 
   const closeMenu = () => setNavOpen(false);
+  const closeDesktopDownloadDialog = () => {
+    setDesktopDownloadsOpen(false);
+    requestAnimationFrame(() => desktopDownloadToggleRef.current?.focus());
+  };
+  const closeMobileDownloadDialog = () => {
+    setMobileDownloadsOpen(false);
+    requestAnimationFrame(() => mobileDownloadToggleRef.current?.focus());
+  };
 
 
   return (
@@ -103,16 +109,22 @@ type HeaderProps = {
           </HeaderLink>
 
           <div className="relative" ref={desktopDownloadRef}>
-            <span
+            <button
               ref={desktopDownloadToggleRef}
-              onClick={() => setDesktopDownloadsOpen(!desktopDownloadsOpen)}
+              type="button"
+              aria-expanded={desktopDownloadsOpen}
+              aria-controls="desktop-downloads"
+              onClick={() => setDesktopDownloadsOpen((open) => !open)}
               className="inline-block cursor-pointer transform transition duration-200 hover:scale-105">
               {labels.downloads}
-            </span>
-            {desktopDownloadsOpen && (
-              <div 
-                className="absolute left-0 mt-2 bg-white border shadow-md rounded-md flex flex-col py-1 text-sm w-56 z-50"
-              >
+            </button>
+            <div
+              id="desktop-downloads"
+              hidden={!desktopDownloadsOpen}
+              className={`absolute left-0 mt-2 bg-white border shadow-md rounded-md flex-col py-1 text-sm w-56 z-50 ${desktopDownloadsOpen ? "flex" : "hidden"}`}
+            >
+              {desktopDownloadsOpen && (
+                <>
                 <a
                     href="/files/JaimeHyland_CV_de_DE_HR_FullStack_latest.pdf"
                     target="_blank"
@@ -135,7 +147,7 @@ type HeaderProps = {
                     copySuccessTitle: labels.copySuccessTitle,
                     copySuccessMessage: labels.copySuccessMessage,
                   }}
-                  onClose={() => setDesktopDownloadsOpen(false)}
+                  onClose={closeDesktopDownloadDialog}
                 />
                 <a
                   href="/files/JaimeHyland_CV_en_GB_HR_FullStack_latest.pdf"
@@ -159,7 +171,7 @@ type HeaderProps = {
                     copySuccessMessage: labels.copySuccessMessage,
 
                   }}
-                  onClose={() => setDesktopDownloadsOpen(false)}
+                  onClose={closeDesktopDownloadDialog}
                 />
                 <a
                   href="/files/JaimeHyland_CV_es_ES_HR_FullStack_latest.pdf"
@@ -183,10 +195,11 @@ type HeaderProps = {
                     copySuccessTitle: labels.copySuccessTitle,
                     copySuccessMessage: labels.copySuccessMessage,
                   }}
-                  onClose={() => setDesktopDownloadsOpen(false)}
+                  onClose={closeDesktopDownloadDialog}
                 />
+                </>
+              )}
             </div>
-            )}
           </div>
         </nav>
 
@@ -283,28 +296,28 @@ type HeaderProps = {
             {labels?.contact}
           </HeaderLink>
 
-          <div className="relative" ref={mobileDownloadRef}>
+          <div className="relative">
 
-            <HeaderLink
-              href="#"
-              pageKey="download"
-              currentKey={pageKey}
+            <button
+              ref={mobileDownloadToggleRef}
+              type="button"
+              aria-expanded={mobileDownloadsOpen}
+              aria-controls="mobile-downloads"
               className={`text-left w-full transform hover:scale-105 transition ${
                 mobileDownloadsOpen ? "font-medium" : "font-normal"
               }`}
-              onClick={(e) => {
-                e.preventDefault();
-                e.stopPropagation();
-                setMobileDownloadsOpen((prev) => !prev);
-              }}
+              onClick={() => setMobileDownloadsOpen((open) => !open)}
             >
               {labels.downloads}
-            </HeaderLink>
+            </button>
             
-            {mobileDownloadsOpen && (
-              <div
-                className="absolute left-2 top-full mt-1 bg-white border shadow-md rounded-md flex flex-col py-1 text-sm w-56 z-50"
-              >
+            <div
+              id="mobile-downloads"
+              hidden={!mobileDownloadsOpen}
+              className={`absolute left-2 top-full mt-1 bg-white border shadow-md rounded-md flex-col py-1 text-sm w-56 z-50 ${mobileDownloadsOpen ? "flex" : "hidden"}`}
+            >
+              {mobileDownloadsOpen && (
+                <>
                 <a
                   href="/files/JaimeHyland_CV_de_DE_HR_FullStack_latest.pdf"
                   target="_blank"
@@ -330,7 +343,7 @@ type HeaderProps = {
                       copySuccessMessage: labels.copySuccessMessage,
                     }}
                     isMobile={true}
-                    onClose={() => setMobileDownloadsOpen(false)}
+                    onClose={closeMobileDownloadDialog}
                   />
                 </div>
 
@@ -359,7 +372,7 @@ type HeaderProps = {
                       copySuccessMessage: labels.copySuccessMessage,
                     }}
                     isMobile={true}
-                    onClose={() => setMobileDownloadsOpen(false)}
+                    onClose={closeMobileDownloadDialog}
                   />
                 </div>
 
@@ -388,11 +401,12 @@ type HeaderProps = {
                       copySuccessMessage: labels.copySuccessMessage,
                     }}
                     isMobile={true}
-                    onClose={() => setMobileDownloadsOpen(false)}
+                    onClose={closeMobileDownloadDialog}
                   />
                 </div>
-              </div>
-            )}
+                </>
+              )}
+            </div>
           </div>
         </div>
       )}

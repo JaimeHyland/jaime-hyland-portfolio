@@ -1,40 +1,51 @@
 "use client";
 
-import { useState, useEffect, ReactNode, useRef } from "react";
+import { useState, useId, ReactNode } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
-import { useActiveId } from "@/components/CollapsibleContext";
 
 type Props = {
   title: string;
+  backgroundClassName?: string;
+  framed?: boolean;
+  subtext?: string;
   children: ReactNode;
   defaultOpen?: boolean;
   id?: string;
 };
 
-export function CollapsibleSection({ title, children, defaultOpen, id }: Props) {
-  const activeId = useActiveId();
+export function CollapsibleSection({
+  title,
+  backgroundClassName = "bg-transparent",
+  framed = false,
+  subtext,
+  children,
+  defaultOpen,
+  id
+}: Props) {
   const [isOpen, setIsOpen] = useState<boolean>(defaultOpen ?? true);
-  const userToggled = useRef(false);
-
-  useEffect(() => {
-    if (!userToggled.current && id && activeId !== "ALL") {
-      setIsOpen(activeId === "ALL");
-    }
-  }, [activeId, id]);
+  const contentId = useId();
 
   return (
-    <section>
-      <button onClick={() => setIsOpen(!isOpen)} className="w-full text-left">
-        <h2
-          id={id}
-          className="text-xl font-semibold border-t border-black bg-gray-300 pt-2 pb-2 pl-3 pr-3 flex items-center justify-between"
-        >
-          {title}
-          {isOpen ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
+    <section className={framed ? "rounded-xl border border-gray-300" : undefined}>
+      <div className={`${framed ? "" : "border-t border-black "}${backgroundClassName}`}>
+        <h2 id={id} className="text-xl font-semibold">
+          <button
+            type="button"
+            aria-expanded={isOpen}
+            aria-controls={contentId}
+            onClick={() => setIsOpen(!isOpen)}
+            className="w-full text-left py-2 px-3 flex items-center justify-between"
+          >
+            {title}
+            {isOpen ? <ChevronUp size={20} className="shrink-0" /> : <ChevronDown size={20} className="shrink-0" />}
+          </button>
         </h2>
-      </button>
+        {subtext && <p className="px-3 pb-2 italic">{subtext}</p>}
+      </div>
 
-      {isOpen && <div className="px-2 pb-4 mt-2 mb-4">{children}</div>}
+      <div id={contentId} hidden={!isOpen} className="px-2 pb-4 mt-2 mb-4">
+        {isOpen && children}
+      </div>
     </section>
   );
 }

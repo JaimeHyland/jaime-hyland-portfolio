@@ -1,7 +1,7 @@
 {
   "pageInline": {
     "title": "Jaime Hyland",
-    "tagline": "Fullstack-Entwickler — Django & Next.js mit i18n",
+    "tagline": "Softwareentwicklung | Produktentwicklung | Internationalisierung",
     "description": "Ich bin ein Full-Stack-Entwickler mit einem Hintergrund in Sprachen und Bildung und entwickle gerne saubere, ansprechende und skalierbare Webanwendungen, die informieren, bilden, die Produktivität steigern und die Lebensqualität verbessern.",
     "buttonLabel": "Suchen Sie einen Entwickler oder Mitstreiter?",
     "buttonText": "Kontakt aufnehmen",
@@ -20,6 +20,30 @@
       "Personalbeschaffung",
       "Remote-Entwickler"
     ]
+  },
+  "homeContent": {
+    "introduction": "Ich bin Full-Stack-Entwickler und komme aus dem Sprach- und Bildungsbereich. Ich entwickle gerne Webanwendungen, die den Alltag erleichtern, und bin gerne am ganzen Prozess beteiligt: von der Frage, wie alles zusammenspielen soll, bis zur Umsetzung und zum Testen. Mich interessiert auch, wie KI die Art verändert, wie wir Software entwickeln, und welche neuen Möglichkeiten sich dadurch eröffnen.",
+    "introductionControls": {
+      "more": "mehr…",
+      "less": "weniger…"
+    },
+    "projects": {
+      "heading": "Lorem ipsum",
+      "familyShopper": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "projectodo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "portfolio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    "aiApproach": {
+      "heading": "Wie ich mit KI arbeite",
+      "description": "Ich setze GitHub Copilot, Codex, Claude Code und ChatGPT in allen Phasen der Softwareentwicklung ein – von der Analyse unbekannten Codes bis zum Schreiben von Regressionstests.\n\nOft arbeite ich mit zwei KI-Agenten parallel. Sie untersuchen ein Problem unabhängig voneinander und fassen ihre Ergebnisse zusammen. Anschließend hinterfragen sie gemeinsam den vorgeschlagenen Lösungsansatz, bevor ich mich für eine Umsetzung entscheide. Damit sie den nötigen Kontext haben, verwende ich projektspezifische Anweisungen und ausgewählte Codeausschnitte.\n\nKI arbeitet sehr präzise, wenn die Aufgabe präzise definiert ist, und ist deutlich weniger zuverlässig, wenn Originalität oder Urteilsvermögen gefragt sind. Deshalb formuliere ich klar abgegrenzte Aufgaben, überlasse ihr die Details und behalte die Gesamtstruktur selbst im Blick. Ihre Annahmen hinterfrage ich, statt ihre Vorschläge einfach zu übernehmen.\n\nAls nächsten Schritt möchte ich nicht nur mit diesen Werkzeugen arbeiten, sondern selbst agentische Systeme entwickeln."
+    },
+    "careerPath": {
+      "heading": "Wie ich hierher gekommen bin",
+      "description": "Bevor ich in die Softwareentwicklung wechselte, war ich viele Jahre als technischer und akademischer Übersetzer tätig und auf Softwarelokalisierung und Internationalisierung spezialisiert. Dabei ging es um weit mehr als die Übersetzung von Texten: Ich beschäftigte mich intensiv mit Softwareprodukten, ihren Entwicklungsprozessen und den Herausforderungen mehrsprachiger Anwendungen.\n\nBei IVU Traffic Technologies entwickelte ich einen automatisierten Lokalisierungsprozess, der in die nächtlichen Builds einer umfangreichen Produktfamilie aus C-, C++- und Java-Anwendungen integriert war. Das System erkannte neue Ressourcen, prüfte die Terminologie und erstellte lokalisierte Builds. Außerdem war ich an der Ablösung des bisherigen Dokumentationssystems durch eine Single-Source-Publishing-Lösung für mehrsprachige technische Dokumentation beteiligt.\n\n2023 wechselte ich in die Full-Stack-Softwareentwicklung – zu einer Zeit, als KI die Übersetzungsbranche zunehmend veränderte. Es war ein Berufswechsel, aber kein Abschied von der Technologie. Vielmehr baute ich auf langjähriger Erfahrung im Umgang mit Software, Entwicklern und den Menschen auf, die ihre Produkte nutzen.\n\nZu meinem früheren Berufsleben gehörten auch Sprachunterricht und Tätigkeiten in technischen und kundenorientierten Umfeldern."
+    },
+    "techStack": "Technologien",
+    "training": "Aus- und Weiterbildung",
+    "clickForMore": "für mehr klicken"
   },
   "techsSection": {
     "heading": "Einige der Technologien, mit denen ich arbeite",

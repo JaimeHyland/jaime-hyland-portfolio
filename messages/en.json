@@ -1,7 +1,7 @@
 {
   "pageInline": {
     "title": "Jaime Hyland",
-    "tagline": "Full-stack developer — Django & Next.js with i18n",
+    "tagline": "- Software Development | Product Engineering | Internationalization",
     "description": "I'm a full-stack developer with a background in languages and education who enjoys building clean, attractive and scalable web apps that inform, educate, increase productivity and improve quality of life.",
     "buttonLabel": "Looking for a collaborator or developer?",
     "buttonText": "Get in touch",
@@ -20,6 +20,30 @@
       "Hiring",
       "Remote Developer"
     ]
+  },
+  "homeContent": {
+    "introduction": "I'm a full-stack developer with a background in languages and education. I enjoy building web applications that make everyday tasks easier, and getting involved in the whole process, from working out how things should fit together to implementing and testing them. I'm also interested in how AI is changing the way we develop software and what new possibilities that opens up.",
+    "introductionControls": {
+      "more": "more…",
+      "less": "less…"
+    },
+    "projects": {
+      "heading": "A few recent projects",
+      "familyShopper": "A full-stack family shopping application that I've developed from an initial project into a more substantial product. I've designed the Django and PostgreSQL architecture, implemented the business logic and built the web interface. I'm now extending it with a React Native client, while continuing to work on testing and refinement with a UX specialist and a manual tester.",
+      "projectodo": "A multilingual web application for a local music collective, combining a Next.js frontend with a Django backend. I used Next.js middleware as a proxy between the two, allowing the frontend to communicate with the backend without running into browser cross-origin restrictions.",
+      "portfolio": "My own multilingual portfolio and CV site (the site you're now looking at), built with Next.js, React and TypeScript. I implemented custom middleware to overcome limitations in Next.js internationalized routing, allowing fully localized URLs while retaining page-specific SEO keywords across the English, German and Spanish versions."
+    },
+    "aiApproach": {
+      "heading": "How I work with AI",
+      "description": "I use GitHub Copilot, Codex, Claude Code and ChatGPT at every stage of development, from reading unfamiliar code to writing regression tests.\n\nI often run two agents in tandem. They examine a problem independently and write up what they find, then challenge the proposed solution before I settle on an implementation. To give them context, I use project-specific instructions and selected extracts of code.AI is very precise when the task is precise, and much less reliable when it needs originality or judgement. So I give it clearly defined tasks, hand over the detail and keep the overall structure for myself. I question its assumptions instead of accepting its suggestions.\n\nI recently needed a collapsible section (on this site as it happens) and described in detail what I wanted. Codex implemented the functionality fairly correctly but clearly using non-standard, overcomplex code. What I should have done after describing what I wanted was to ask how this effect is normally implemented, checked the answer thoroughly against existing implementations, and only then given the instruction to implement it in the standard way.\n\nI'd like to move from using these tools to building agentic systems."
+    },
+    "careerPath": {
+      "heading": "How I got here",
+      "description": "Before moving into software development, I spent many years working as a technical and academic translator, specialising in software localisation and internationalisation. My work involved much more than translating text: it brought me into close contact with software products, their development processes and the challenges of supporting multiple languages.\n\nAt IVU Traffic Technologies, I developed an automated localisation process integrated into the nightly builds of a complex suite of C, C++ and Java products. It detected new resources, checked terminology and generated localised builds. I also helped replace the existing documentation system with a single-source publishing solution for multilingual technical documentation.\n\nIn 2023, as AI's transformation of the translation industry was accelerating, I made the move into full-stack software development. It was a change of profession, but not a departure from technology. I was building on years of experience working with software, developers and the people who use their products.\n\nMy earlier career also included language education and work in technical and customer-facing environments. Those experiences continue to inform how I approach problems and work with other people."
+    },
+    "techStack": "Tech stack",
+    "training": "Training",
+    "clickForMore": "more details ..."
   },
   "techsSection": {
     "heading": "Some of the technologies I work with",

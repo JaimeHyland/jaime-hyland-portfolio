@@ -1,10 +1,14 @@
-import { getLocale } from "next-intl/server";
+import Image from "next/image";
+import { getLocale, getTranslations } from "next-intl/server";
 import messagesEn from "../../messages/en.json";
 import messagesEs from "../../messages/es.json";
 import messagesDe from "../../messages/de.json";
 
 import TechsSection from "@/components/TechsSection";
 import EducationSection from "@/components/EducationSection";
+import { CollapsibleSection } from "@/components/CollapsibleSection";
+import CollapsibleText from "@/components/CollapsibleText";
+import { getAnchor } from "@/lib/paths";
 
 import { generateMetadata as headMetadata } from "./head";
 
@@ -14,59 +18,112 @@ const messagesMap = {
   de: messagesDe
 };
 
-type PageInline = {
-  title: string;
-  tagline: string;
-  description: string;
-  buttonLabel: string;
-  buttonText: string;
-};
-
-type TechsItem = {
-  title: string;
-  description: string;
-};
-
-type TechsSectionType = {
-  heading: string;
-  items: Record<string, TechsItem>;
-};
-
-
 export async function generateMetadata() {
   const locale = await getLocale();
   return await headMetadata({ params: { locale } });
 }
 
 export default async function HomePage() {
-  const locale = await getLocale();
-
-  const messages = (messagesMap[locale as "en" | "es" | "de"] || messagesEn) as {
-    pageInline: PageInline;
-    techsSection: TechsSectionType;
-  };
-
-  const { title, tagline, description, buttonLabel, buttonText } = messages.pageInline;
+  const [locale, t] = await Promise.all([getLocale(), getTranslations()]);
+  const language = locale === "es" || locale === "de" ? locale : "en";
+  const { pageInline, homeContent, techsSection, educationSection } = messagesMap[language];
+  const { title, tagline, buttonLabel, buttonText } = pageInline;
+  const sentences = new Intl.Segmenter(language, { granularity: "sentence" });
+  const firstSentence = (text: string) => sentences.segment(text).containing(0)?.segment.trimEnd() ?? text;
+  const featuredProjects = [
+    {
+      id: "family-shopper",
+      name: t("section2.projects.shoppingListApp.name"),
+      href: t("section2.projects.shoppingListApp.siteURL"),
+      description: homeContent.projects.familyShopper
+    },
+    {
+      id: "projectodo",
+      name: t("section2.projects.projectodo.name"),
+      href: t("section2.projects.projectodo.siteURL"),
+      description: homeContent.projects.projectodo
+    },
+    {
+      id: "portfolio",
+      name: "jaime-hyland.com",
+      href: getAnchor({ t, locale: language, key: "independent" }),
+      description: homeContent.projects.portfolio,
+      icon: "/images/bee-favicon.svg"
+    }
+  ];
 
   return (
     <main className="px-6 py-10 max-w-6xl mx-auto">
-      {/* Hero / Intro Section */}
-      <section className="mb-16 flex flex-col sm:flex-row items-start">
-        <div className="w-full sm:w-auto flex justify-center sm:justify-start mb-4 sm:mb-0">
-          <img src="/images/small_photo.jpg" alt="Jaime Hyland" className="w-48 h-48 rounded-full" />
-        </div>
-        <div className="flex-1 flex flex-col items-center text-center">
+      <section className="mb-10 flex flex-col items-center gap-6 sm:flex-row sm:items-start">
+        <img src="/images/small_photo.jpg" alt="Jaime Hyland" className="w-48 h-48 shrink-0 rounded-full" />
+        <div className="flex-1 text-center">
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">{title}</h1>
           <p className="text-xl text-gray-700 mb-2">{tagline}</p>
-          <p className="text-lg text-gray-600 max-w-2xl">{description}</p>
+          <CollapsibleText
+            textId="home-introduction-text"
+            text={homeContent.introduction}
+            teaser={firstSentence(homeContent.introduction)}
+            className="text-lg text-gray-600"
+            {...homeContent.introductionControls}
+          />
         </div>
       </section>
 
-      {/* Tech Section */}
-      <TechsSection locale={locale} />
+      <div className="mb-16 grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
+        <div className="space-y-10">
+          <section>
+            <h2 className="text-2xl font-semibold mb-4 text-center">{homeContent.projects.heading}</h2>
+            <ul className="space-y-3">
+              {featuredProjects.map((project) => (
+                <li key={project.id} className="rounded-xl border border-gray-300 p-4">
+                  <h3 className="flex items-center gap-2 text-lg font-semibold">
+                    {project.icon && <Image src={project.icon} alt="" width={24} height={24} />}
+                    <a href={project.href} className="underline hover:text-blue-700">{project.name}</a>
+                  </h3>
+                  <CollapsibleText
+                    textId={`home-project-${project.id}-text`}
+                    text={project.description}
+                    teaser={firstSentence(project.description)}
+                    className="mt-1 text-gray-700"
+                    {...homeContent.introductionControls}
+                  />
+                </li>
+              ))}
+            </ul>
+          </section>
 
-      {/* Learning / Education */}
-      <EducationSection locale={locale} />
+          <section>
+            <h2 className="text-2xl font-semibold mb-4">{homeContent.aiApproach.heading}</h2>
+            <CollapsibleText
+              textId="home-ai-approach-text"
+              text={homeContent.aiApproach.description}
+              teaser={firstSentence(homeContent.aiApproach.description)}
+              className="text-lg text-gray-700"
+              {...homeContent.introductionControls}
+            />
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-semibold mb-4">{homeContent.careerPath.heading}</h2>
+            <CollapsibleText
+              textId="home-career-path-text"
+              text={homeContent.careerPath.description}
+              teaser={firstSentence(homeContent.careerPath.description)}
+              className="text-lg text-gray-700"
+              {...homeContent.introductionControls}
+            />
+          </section>
+        </div>
+
+        <aside className="space-y-4">
+          <CollapsibleSection title={homeContent.techStack} subtext={techsSection.heading} defaultOpen={false} framed>
+            <TechsSection locale={language} />
+          </CollapsibleSection>
+          <CollapsibleSection title={homeContent.training} subtext={educationSection.heading} defaultOpen={false} framed>
+            <EducationSection />
+          </CollapsibleSection>
+        </aside>
+      </div>
 
       {/* CTA */}
       <section className="text-center">

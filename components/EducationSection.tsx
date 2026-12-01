@@ -3,16 +3,7 @@
 import { useState } from "react";
 import EducationModal from "./EducationModal";
 import { useTranslations } from "next-intl";
-
-import messagesEn from "../messages/en.json";
-import messagesEs from "../messages/es.json";
-import messagesDe from "../messages/de.json";
-
-const messagesMap = {
-  en: messagesEn,
-  es: messagesEs,
-  de: messagesDe
-};
+import DetailIconButton from "./DetailIconButton";
 
 interface InstitutionProps {
   title: string;
@@ -21,14 +12,7 @@ interface InstitutionProps {
   content: React.ReactNode;
 }
 
-export default function EducationSection({ locale }: { locale: string }) {
-  const messages = (messagesMap[locale as "en" | "es" | "de"] || messagesEn) as {
-    pageInline: any
-    educationSection: { heading: string; [key: string]: any };
-    };
-
-  const { heading: educationTitle } = messages.educationSection;
-
+export default function EducationSection() {
   const t = useTranslations("educationSection");
   const [modalOpen, setModalOpen] = useState(false);
   const [modalContent, setModalContent] = useState<InstitutionProps>({
@@ -217,18 +201,17 @@ export default function EducationSection({ locale }: { locale: string }) {
   ];
 
   return (
-    <section className="mb-16">
-      <h2 className="text-2xl font-semibold text-center mb-6">{educationTitle}</h2>
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 justify-items-center">
+    <div>
+      <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-6 justify-items-center">
         {institutions.map((inst, index) => (
-          <div
+          <DetailIconButton
             key={index}
-            className="flex items-center justify-center h-28 w-full cursor-pointer"
-            title={inst.alt}
+            className="flex items-center justify-center h-28 w-full"
+            label={inst.alt}
             onClick={() => handleClick(inst)}
           >
-            <img src={inst.img} alt={inst.alt} className="max-h-full max-w-full object-contain" />
-          </div>
+            <img src={inst.img} alt="" className="max-h-full max-w-full object-contain" />
+          </DetailIconButton>
         ))}
       </div>
       <EducationModal
@@ -237,6 +220,6 @@ export default function EducationSection({ locale }: { locale: string }) {
         title={modalContent.title}
         content={modalContent.content}
       />
-    </section>
+    </div>
   );
 }

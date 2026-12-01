@@ -21,7 +21,7 @@ export default function ProjectsPage() {
       <h1 className="text-3xl font-bold mb-6">{t("title")}</h1>
       <p className="mb-6">{t("projIntro")}</p>
 
-      <CollapsibleSection id={t("portfolioAnchors.independent")} title={t("section2.title")}>
+      <CollapsibleSection id={t("portfolioAnchors.independent")} title={t("section2.title")} backgroundClassName="bg-gray-300">
         <p className="mb-4 italic">{t("section2.description")}</p>
         <ul className="space-y-2">
           <CollapsibleItem title={t("section2.projects.shoppingListApp.name")}>
@@ -281,7 +281,7 @@ export default function ProjectsPage() {
         </ul>
       </CollapsibleSection>
 
-      <CollapsibleSection id={t("portfolioAnchors.ciProjects")} title={t("section1.title")}>
+      <CollapsibleSection id={t("portfolioAnchors.ciProjects")} title={t("section1.title")} backgroundClassName="bg-gray-300">
         <p className="mb-4">{t("section1.description")}</p>
         <ul className="space-y-4">
           <li>
@@ -346,7 +346,7 @@ export default function ProjectsPage() {
         </ul>
       </CollapsibleSection>
 
-      <CollapsibleSection id={t("portfolioAnchors.hackathons")} title={t("section3.title")}>
+      <CollapsibleSection id={t("portfolioAnchors.hackathons")} title={t("section3.title")} backgroundClassName="bg-gray-300">
         <p className="mb-4">{t("section3.description1")}</p>
         <p className="mb-4">{t("section3.description2")}</p>
         <ul className="space-y-6">
@@ -435,7 +435,7 @@ export default function ProjectsPage() {
           </li>
         </ul>
       </CollapsibleSection>
-      <CollapsibleSection id={t("portfolioAnchors.workProjects")} title={t("section4.title")}>
+      <CollapsibleSection id={t("portfolioAnchors.workProjects")} title={t("section4.title")} backgroundClassName="bg-gray-300">
         <ul>
           <li>
             <strong>{t("section4.projects.microbus-l10n.name")}</strong>

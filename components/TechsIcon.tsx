@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { IconType } from "react-icons";
+import DetailIconButton from "./DetailIconButton";
 
 type TechsIconProps = {
   Icon?: IconType;
@@ -27,12 +28,13 @@ export default function TechsIcon({ Icon, imgSrc, title, description}: TechsIcon
     );
 
   return (
-    <div
-      className={`w-10 h-10 cursor-pointer ${hoverClass} flex items-center justify-center`}
+    <DetailIconButton
+      label={title}
+      className={`w-10 h-10 ${hoverClass} flex items-center justify-center`}
       onClick={handleClick}
     >
-      {Icon && <Icon className="w-full h-full" title={title} />}
-      {imgSrc && <img src={imgSrc} alt={title} title={title} className="w-full h-full object-contain" />}
-    </div>
+      {Icon && <Icon className="w-full h-full" aria-hidden="true" />}
+      {imgSrc && <img src={imgSrc} alt="" className="w-full h-full object-contain" />}
+    </DetailIconButton>
   );
 }

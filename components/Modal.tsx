@@ -1,5 +1,9 @@
-import { ReactNode, useState, useRef, useEffect } from "react";
+"use client";
+
+import { ReactNode, useState, useRef, useEffect, useLayoutEffect, useId } from "react";
+import { useLocale } from "next-intl";
 import DraggableWrapper from "./DraggableWrapper";
+import { localizedLabels } from "@/lib/labels";
 
 interface ModalProps {
   children: ReactNode;
@@ -22,7 +26,32 @@ export default function Modal({
   const [isMaximized, setIsMaximized] = useState(false);
   const [isResizing, setIsResizing] = useState(false);
   const modalRef = useRef<HTMLDivElement>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const titleId = useId();
+  const locale = useLocale();
+  const closeLabel = localizedLabels[locale === "de" || locale === "es" ? locale : "en"].close;
 
+  useLayoutEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+
+    const opener = document.activeElement;
+    const heading = dialog.querySelector<HTMLElement>("h1, h2, h3, h4, h5, h6");
+    if (heading) {
+      if (!heading.id) heading.id = titleId;
+      dialog.setAttribute("aria-labelledby", heading.id);
+    }
+
+    dialog.showModal();
+    closeRef.current?.focus();
+    return () => {
+      dialog.close();
+      queueMicrotask(() => {
+        if (!dialog.open && opener instanceof HTMLElement && opener.isConnected) opener.focus();
+      });
+    };
+  }, [titleId]);
 
   // Handle maximize/minimize
   const handleMaximize = (e: React.MouseEvent) => {
@@ -72,11 +101,46 @@ export default function Modal({
   }, [isResizing]);
 
   return (
-    <div
-      className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50"
-      onMouseDown={() => {
-        // ✅ Change: only close on backdrop mousedown if NOT resizing
-        if (!isResizing) onClose?.();
+    <dialog
+      ref={dialogRef}
+      role="dialog"
+      aria-modal="true"
+      aria-label={locale === "es" ? "Cuadro de diálogo" : "Dialog"}
+      className="fixed inset-0 m-0 h-full w-full max-h-none max-w-none items-center justify-center border-0 bg-black bg-opacity-50 p-0 open:flex backdrop:bg-transparent"
+      onMouseDown={(event) => {
+        if (event.target === event.currentTarget && !isResizing && onClose) {
+          event.preventDefault();
+          onClose();
+        }
+      }}
+      onCancel={(event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        onClose?.();
+      }}
+      onKeyDown={(event) => {
+        if (event.key === "Escape") {
+          event.preventDefault();
+          event.stopPropagation();
+          onClose?.();
+          return;
+        }
+        if (event.key !== "Tab") return;
+        const dialog = event.currentTarget;
+        const tabbable = Array.from(dialog.querySelectorAll<HTMLElement>(
+          "button, a[href], input, select, textarea, [tabindex], [contenteditable]"
+        )).filter((element) =>
+          element.tabIndex >= 0 && !element.matches(":disabled") &&
+          element.getClientRects().length > 0 && getComputedStyle(element).visibility === "visible"
+        );
+        const first = tabbable[0];
+        const last = tabbable[tabbable.length - 1];
+        const active = document.activeElement;
+
+        if (!first || (event.shiftKey ? active === first : active === last) || active === dialog) {
+          event.preventDefault();
+          (event.shiftKey ? last : first)?.focus();
+        }
       }}
     >
       <DraggableWrapper draggable={draggable} bounds={undefined}>
@@ -100,12 +164,12 @@ export default function Modal({
             pointerEvents: isResizing ? "all" : "auto",
           }}
 
-          onMouseDown={(e) => e.stopPropagation()}
         >
           {/* Top-right controls */}
           <div className="absolute top-2 right-2 flex gap-2 z-10">
             {maximizable && (
               <button
+                type="button"
                 onClick={handleMaximize}
                 className="text-black hover:text-gray-800 text-lg font-bold"
               >
@@ -118,12 +182,17 @@ export default function Modal({
                 )} 
               </button>
             )}
-            <button
-              onClick={onClose}
-              className="text-gray-500 hover:text-gray-800 text-lg font-bold"
-            >
-              &times;
-            </button>
+            {onClose && (
+              <button
+                ref={closeRef}
+                type="button"
+                aria-label={closeLabel}
+                onClick={onClose}
+                className="text-gray-500 hover:text-gray-800 text-lg font-bold"
+              >
+                &times;
+              </button>
+            )}
           </div>
 
           {/* Drag handle */}
@@ -166,6 +235,6 @@ export default function Modal({
           )}
         </div>
       </DraggableWrapper>
-    </div>
+    </dialog>
   );
 }

@@ -1,7 +1,7 @@
 {
   "pageInline": {
     "title": "Jaime Hyland",
-    "tagline": "Desarrollador full-stack — Django y Next.js con i18n",
+    "tagline": "Desarrollo de software | Ingeniería de producto | Internacionalización",
     "description": "Soy un desarrollador full-stack con experiencia en lenguas y educación, y disfruto creando aplicaciones web limpias, atractivas y escalables que informan, educan, aumentan la productividad y mejoran la calidad de vida.",
     "buttonLabel": "¿Buscas un colaborador o desarrollador?",
     "buttonText": "Ponte en contacto",
@@ -20,6 +20,30 @@
       "Reclutamiento",
       "Desarrollador remoto"
     ]
+  },
+  "homeContent": {
+    "introduction": "Soy desarrollador full-stack y vengo del mundo de las lenguas y la educación. Me gusta crear aplicaciones web que faciliten las tareas cotidianas e implicarme en todo el proceso, desde pensar cómo encajan las distintas piezas hasta implementarlas y probarlas. También me interesa cómo la IA está cambiando nuestra forma de desarrollar software y qué nuevas posibilidades abre.",
+    "introductionControls": {
+      "more": "más…",
+      "less": "menos…"
+    },
+    "projects": {
+      "heading": "Lorem ipsum",
+      "familyShopper": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "projectodo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "portfolio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    "aiApproach": {
+      "heading": "Cómo trabajo con la IA",
+      "description": "Utilizo GitHub Copilot, Codex, Claude Code y ChatGPT en todas las etapas del desarrollo de software, desde analizar código desconocido hasta escribir pruebas de regresión.\n\nA menudo trabajo con dos agentes de IA en paralelo. Cada uno analiza el problema por su cuenta y resume sus conclusiones. Después, contrastan el enfoque propuesto antes de que yo decida cómo llevarlo a la práctica. Para proporcionarles el contexto necesario, utilizo instrucciones específicas para cada proyecto y fragmentos de código seleccionados.\n\nLa IA es muy precisa cuando la tarea está bien definida, y bastante menos fiable cuando requiere originalidad o criterio propio. Por eso le asigno tareas concretas, delego los detalles y me reservo la visión de conjunto. Cuestiono sus suposiciones en lugar de aceptar sus sugerencias sin más.\n\nMi siguiente paso sería pasar de utilizar estas herramientas a desarrollar mis propios sistemas basados en agentes."
+    },
+    "careerPath": {
+      "heading": "Cómo he llegado hasta aquí",
+      "description": "Antes de dedicarme al desarrollo de software, trabajé durante muchos años como traductor técnico y académico, especializado en localización e internacionalización de software. Mi trabajo iba mucho más allá de traducir textos: me permitió conocer de cerca los productos de software, sus procesos de desarrollo y los retos que plantea ofrecerlos en varios idiomas.\n\nEn IVU Traffic Technologies desarrollé un proceso automatizado de localización integrado en las compilaciones nocturnas de una compleja suite de productos en C, C++ y Java. El sistema detectaba nuevos recursos, comprobaba la terminología y generaba versiones localizadas. También participé en la sustitución del sistema de documentación existente por una solución de publicación de fuente única para la documentación técnica multilingüe.\n\nEn 2023, mientras la IA aceleraba la transformación del sector de la traducción, di el paso al desarrollo de software full-stack. Fue un cambio de profesión, pero no un alejamiento de la tecnología. Estaba aprovechando los años de experiencia que había acumulado trabajando con software, desarrolladores y las personas que utilizan sus productos.\n\nMi trayectoria anterior también incluye la enseñanza de idiomas y el trabajo en entornos técnicos y de atención al cliente."
+    },
+    "techStack": "Tecnologías",
+    "training": "Formación",
+    "clickForMore": "haz clic para saber más"
   },
   "techsSection": {
     "heading": "Algunas de las tecnologías con las que trabajo",

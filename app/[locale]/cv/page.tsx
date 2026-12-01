@@ -63,11 +63,11 @@ export default function CVPage() {
   </div>
 </div>
 
-      <CollapsibleSection title={t("summary.title")}>
+      <CollapsibleSection title={t("summary.title")} backgroundClassName="bg-gray-300">
         <p>{t("summary.text")}</p>
       </CollapsibleSection>
 
-      <CollapsibleSection title={t("technologies.heading")}>
+      <CollapsibleSection title={t("technologies.heading")} backgroundClassName="bg-gray-300">
         <div className="grid grid-cols-[35%,1fr] md:grid-cols-[auto,1fr] gap-x-4 gap-y-2">
           <div lang={locale} className="font-semibold break-words hyphens-auto">{t("technologies.programmingPt")}</div>
           <div>{t("technologies.programmingText")}</div>
@@ -93,7 +93,7 @@ export default function CVPage() {
         </div>
       </CollapsibleSection>
 
-      <CollapsibleSection title={t("education.heading")}>
+      <CollapsibleSection title={t("education.heading")} backgroundClassName="bg-gray-300">
         <div className="grid grid-cols-[25%,1fr] md:grid-cols-[auto,1fr] gap-x-4 gap-y-2">
           {educationItems.map((item: { period: string; text: string }, i: number) => (
             <React.Fragment key={i}>
@@ -104,7 +104,7 @@ export default function CVPage() {
         </div>
       </CollapsibleSection>
 
-      <CollapsibleSection title={t("portfolio.heading")}>
+      <CollapsibleSection title={t("portfolio.heading")} backgroundClassName="bg-gray-300">
         <p>{t("portfolio.intro")}</p>
         <ul className="list-disc list-outside pl-6">
           {richPortfolioItems.map((item, i) => (
@@ -113,7 +113,7 @@ export default function CVPage() {
         </ul>
       </CollapsibleSection>
 
-      <CollapsibleSection id="germany-experience" title={t("workExperienceGermany.heading")}>
+      <CollapsibleSection id="germany-experience" title={t("workExperienceGermany.heading")} backgroundClassName="bg-gray-300">
         <div className="grid grid-cols-[25%,1fr] md:grid-cols-[auto,1fr] gap-x-4 gap-y-2">
           {t.raw("workExperienceGermany.items").map(
             (
@@ -153,6 +153,7 @@ export default function CVPage() {
       <CollapsibleSection
         id="ireland-experience"
         title={t("workExperienceIreland.heading")}
+        backgroundClassName="bg-gray-300"
         defaultOpen={false}
       >
         <div className="grid grid-cols-[25%,1fr] md:grid-cols-[auto,1fr] gap-x-4 gap-y-2">
@@ -194,6 +195,7 @@ export default function CVPage() {
       <CollapsibleSection
         id="spain-experience"
         title={t("workExperienceSpain.heading")}
+        backgroundClassName="bg-gray-300"
         defaultOpen={false}
       >
         <div className="grid grid-cols-[25%,1fr] md:grid-cols-[auto,1fr] gap-x-4 gap-y-2">
@@ -232,7 +234,7 @@ export default function CVPage() {
         </div>
       </CollapsibleSection>
 
-      <CollapsibleSection id="seasonalWork" title={t("seasonalWork.heading")} defaultOpen={false}>
+      <CollapsibleSection id="seasonalWork" title={t("seasonalWork.heading")} backgroundClassName="bg-gray-300" defaultOpen={false}>
         <div className="grid grid-cols-[40%,1fr] md:grid-cols-[auto,1fr] gap-x-4 gap-y-2">
           {t.raw("seasonalWork.items").map(
             (
@@ -269,7 +271,7 @@ export default function CVPage() {
         </div>
       </CollapsibleSection>
 
-      <CollapsibleSection title={t("workRelevantSkills.heading")}>
+      <CollapsibleSection title={t("workRelevantSkills.heading")} backgroundClassName="bg-gray-300">
         <div className="grid grid-cols-[25%,1fr] md:grid-cols-[auto,1fr] gap-x-4 gap-y-2">
           <div lang={locale} className="font-semibold break-words hyphens-auto">{t("workRelevantSkills.languagesPt")}</div>
           
@@ -292,7 +294,7 @@ export default function CVPage() {
         </div>
       </CollapsibleSection>
 
-      <CollapsibleSection title={t("hobbies.heading")}>
+      <CollapsibleSection title={t("hobbies.heading")} backgroundClassName="bg-gray-300">
         <ul className="list-disc list-outside pl-6">
           <li key="line1">{t("hobbies.line1")}</li>
           <li key="line2">
