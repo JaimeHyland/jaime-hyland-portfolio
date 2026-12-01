@@ -69,10 +69,10 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <div className="mb-16 grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
-        <div className="space-y-10">
-          <section>
-            <h2 className="text-2xl font-semibold mb-4 text-center">{homeContent.projects.heading}</h2>
+      <div className="mb-16 grid gap-x-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
+        <h2 id="home-projects-heading" className="text-2xl font-semibold mb-4 text-center">{homeContent.projects.heading}</h2>
+        <div className="space-y-10 lg:col-start-1">
+          <section aria-labelledby="home-projects-heading">
             <ul className="space-y-3">
               {featuredProjects.map((project) => (
                 <li key={project.id} className="rounded-xl border border-gray-300 p-4">
@@ -115,7 +115,7 @@ export default async function HomePage() {
           </section>
         </div>
 
-        <aside className="space-y-4">
+        <aside className="mt-10 space-y-4 lg:mt-0">
           <CollapsibleSection title={homeContent.techStack} subtext={techsSection.heading} defaultOpen={false} framed>
             <TechsSection locale={language} />
           </CollapsibleSection>
