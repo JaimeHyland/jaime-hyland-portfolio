@@ -54,11 +54,11 @@ export default async function HomePage() {
 
   return (
     <main className="px-6 py-10 max-w-6xl mx-auto">
-      <section className="mb-10 flex flex-col items-center gap-6 sm:flex-row sm:items-start">
-        <img src="/images/small_photo.jpg" alt="Jaime Hyland" className="w-48 h-48 shrink-0 rounded-full" />
+      <section className="mb-6 flex flex-col items-center gap-6 sm:flex-row sm:items-start">
+        <img src="/images/small_photo.jpg" alt="Jaime Hyland" className="w-48 h-48 shrink-0 rounded-full lg:size-36" />
         <div className="flex-1 text-center">
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">{title}</h1>
-          <p className="text-xl text-gray-700 mb-2">{tagline}</p>
+          <p className="text-xl font-bold text-gray-700 mb-2">{tagline}</p>
           <CollapsibleText
             textId="home-introduction-text"
             text={homeContent.introduction}
@@ -70,8 +70,8 @@ export default async function HomePage() {
       </section>
 
       <div className="mb-16 grid gap-x-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
-        <h2 id="home-projects-heading" className="text-2xl font-semibold mb-4 text-center">{homeContent.projects.heading}</h2>
-        <div className="space-y-10 lg:col-start-1">
+        <h2 id="home-projects-heading" className="text-2xl font-semibold mb-4 text-center lg:col-start-1 lg:row-start-1">{homeContent.projects.heading}</h2>
+        <div className="space-y-10 lg:col-start-1 lg:row-start-2">
           <section aria-labelledby="home-projects-heading">
             <ul className="space-y-3">
               {featuredProjects.map((project) => (
@@ -115,7 +115,7 @@ export default async function HomePage() {
           </section>
         </div>
 
-        <aside className="mt-10 space-y-4 lg:mt-0">
+        <aside className="mt-10 space-y-4 lg:col-start-2 lg:row-start-2 lg:mt-0">
           <CollapsibleSection title={homeContent.techStack} subtext={techsSection.heading} defaultOpen={false} framed>
             <TechsSection locale={language} />
           </CollapsibleSection>
