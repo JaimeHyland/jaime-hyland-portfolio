@@ -1,7 +1,7 @@
 {
   "pageInline": {
     "title": "Jaime Hyland",
-    "tagline": "- Software Development | Product Engineering | Internationalization",
+    "tagline": "Software Development | Product Engineering | Internationalization",
     "description": "I'm a full-stack developer with a background in languages and education who enjoys building clean, attractive and scalable web apps that inform, educate, increase productivity and improve quality of life.",
     "buttonLabel": "Looking for a collaborator or developer?",
     "buttonText": "Get in touch",
@@ -35,7 +35,7 @@
     },
     "aiApproach": {
       "heading": "How I work with AI",
-      "description": "I use GitHub Copilot, Codex, Claude Code and ChatGPT at every stage of development, from reading unfamiliar code to writing regression tests.\n\nI often run two agents in tandem. They examine a problem independently and write up what they find, then challenge the proposed solution before I settle on an implementation. To give them context, I use project-specific instructions and selected extracts of code.AI is very precise when the task is precise, and much less reliable when it needs originality or judgement. So I give it clearly defined tasks, hand over the detail and keep the overall structure for myself. I question its assumptions instead of accepting its suggestions.\n\nI recently needed a collapsible section (on this site as it happens) and described in detail what I wanted. Codex implemented the functionality fairly correctly but clearly using non-standard, overcomplex code. What I should have done after describing what I wanted was to ask how this effect is normally implemented, checked the answer thoroughly against existing implementations, and only then given the instruction to implement it in the standard way.\n\nI'd like to move from using these tools to building agentic systems."
+      "description": "I use GitHub Copilot, Codex, Claude Code and ChatGPT at every stage of development, from reading unfamiliar code to writing regression tests.\n\nI often run two agents in tandem. They examine a problem independently and write up what they find, then I challenge the proposed solution before I settle on an implementation. To give them context, I use project-specific instructions and selected extracts of code\n\n.AI is very precise when the task is precise, and much less reliable when it needs originality or judgement. So I give it clearly defined tasks, hand over the detail and keep the overall structure for myself. I question its assumptions instead of accepting its suggestions.\n\nI recently needed a collapsible section (on this site as it happens) and described in detail what I wanted. Codex implemented the functionality fairly correctly but clearly using non-standard, overcomplex code. What I should have done after describing what I wanted was to ask how this effect is normally implemented, checked the answer thoroughly against existing implementations, and only then given the instruction to implement it in the standard way.\n\nI'd like to move from using these tools to building agentic systems."
     },
     "careerPath": {
       "heading": "How I got here",
