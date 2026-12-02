@@ -7,6 +7,12 @@ type Props = {
   title: string;
   backgroundClassName?: string;
   framed?: boolean;
+  // When true, applies a rounded, bordered frame (matching `framed`'s corner
+  // radius, with a border colour that stays visible against this header's
+  // own background) around the heading bar only, instead of the plain top
+  // border line - leaving the section's content area unframed. Used on the
+  // CV page, where the whole-section `framed` look isn't wanted.
+  framedHeading?: boolean;
   subtext?: string;
   children: ReactNode;
   defaultOpen?: boolean;
@@ -20,6 +26,7 @@ export function CollapsibleSection({
   title,
   backgroundClassName = "bg-transparent",
   framed = false,
+  framedHeading = false,
   subtext,
   children,
   defaultOpen,
@@ -29,9 +36,18 @@ export function CollapsibleSection({
   const [isOpen, setIsOpen] = useState<boolean>(defaultOpen ?? true);
   const contentId = useId();
 
+  const headerEdgingClassName = framed
+    ? ""
+    : framedHeading
+      // A visible, minimally thin edge: border-gray-300 (used by `framed`
+      // elsewhere) is invisible against this header's own bg-gray-300 fill,
+      // so a darker, contrasting grey is used here instead.
+      ? "rounded-xl border border-gray-600 overflow-hidden "
+      : "border-t border-black ";
+
   return (
     <section className={framed ? "rounded-xl border border-gray-300 overflow-hidden" : undefined}>
-      <div className={`${framed ? "" : "border-t border-black "}${backgroundClassName}`}>
+      <div className={`${headerEdgingClassName}${backgroundClassName}`}>
         <h2 id={id} className="text-xl font-semibold">
           <button
             type="button"
