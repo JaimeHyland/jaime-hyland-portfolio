@@ -68,7 +68,7 @@ type HeaderProps = {
     return () => document.removeEventListener("pointerdown", handleClickOutsideMenus);
   }, [navOpen, desktopDownloadsOpen]);
 
-  const pageKey = (["home", "cv", "projects", "contact"] as const).find(
+  const pageKey = (["home", "cv", "projects", "contact", "impressum"] as const).find(
       (key) => pathname === `/${lang}/${getPagePath(t, key)}`
     ) ?? "home";
 
