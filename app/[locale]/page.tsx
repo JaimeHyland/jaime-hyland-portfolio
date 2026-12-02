@@ -35,13 +35,15 @@ export default async function HomePage() {
       id: "family-shopper",
       name: t("section2.projects.shoppingListApp.name"),
       href: t("section2.projects.shoppingListApp.siteURL"),
-      description: homeContent.projects.familyShopper
+      description: homeContent.projects.familyShopper,
+      icon: "/images/family-shopper.svg"
     },
     {
       id: "projectodo",
       name: t("section2.projects.projectodo.name"),
       href: t("section2.projects.projectodo.siteURL"),
-      description: homeContent.projects.projectodo
+      description: homeContent.projects.projectodo,
+      icon: "/images/projectodo.svg"
     },
     {
       id: "portfolio",

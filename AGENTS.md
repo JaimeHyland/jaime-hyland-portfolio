@@ -78,7 +78,10 @@
   results. Note blockers, the current stage, and the next step when they
   matter. Distinguish verified outcomes from recommendations.
 - Copy each structured report, including short completion summaries, to the
-  Windows clipboard before sending it. Finalize the report first, then use a
+  Windows clipboard before sending it. This applies to every report with no
+  exceptions, unless the user clearly and explicitly instructs otherwise in
+  that same request. Treat it as a mandatory last step of drafting any
+  report, not an optional nicety. Finalize the report first, then use a
   standalone PowerShell `Set-Clipboard` call with a single-quoted here-string
   containing the exact report text. If the clipboard is unavailable, say so
   rather than claiming the copy succeeded.
