@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useId, ReactNode } from "react";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { ChevronDown, ChevronUp, LucideIcon } from "lucide-react";
 
 type Props = {
   title: string;
@@ -11,6 +11,9 @@ type Props = {
   children: ReactNode;
   defaultOpen?: boolean;
   id?: string;
+  // Optional leading icon shown to the left of the title, e.g. `Code2` from
+  // lucide-react. Left undefined, no icon is rendered (existing behaviour).
+  icon?: LucideIcon;
 };
 
 export function CollapsibleSection({
@@ -20,13 +23,14 @@ export function CollapsibleSection({
   subtext,
   children,
   defaultOpen,
-  id
+  id,
+  icon: Icon
 }: Props) {
   const [isOpen, setIsOpen] = useState<boolean>(defaultOpen ?? true);
   const contentId = useId();
 
   return (
-    <section className={framed ? "rounded-xl border border-gray-300" : undefined}>
+    <section className={framed ? "rounded-xl border border-gray-300 overflow-hidden" : undefined}>
       <div className={`${framed ? "" : "border-t border-black "}${backgroundClassName}`}>
         <h2 id={id} className="text-xl font-semibold">
           <button
@@ -36,7 +40,10 @@ export function CollapsibleSection({
             onClick={() => setIsOpen(!isOpen)}
             className="w-full text-left py-2 px-3 flex items-center justify-between"
           >
-            {title}
+            <span className="flex items-center gap-3 sm:gap-4">
+              {Icon && <Icon size={20} className="shrink-0" aria-hidden="true" />}
+              {title}
+            </span>
             {isOpen ? <ChevronUp size={20} className="shrink-0" /> : <ChevronDown size={20} className="shrink-0" />}
           </button>
         </h2>

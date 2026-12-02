@@ -216,6 +216,7 @@
       },
       "pdf-merger": {
         "name": "Local PDF Merger",
+        "liveText": "Enlace al sitio en vivo",
         "siteURL": "https://pdf-merge-app-five.vercel.app/",
         "codebaseText": "Repositorio en GitHub",
         "codebaseURL": "https://github.com/JaimeHyland/pdf_merge_app/",

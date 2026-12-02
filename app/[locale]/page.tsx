@@ -34,21 +34,21 @@ export default async function HomePage() {
     {
       id: "family-shopper",
       name: t("section2.projects.shoppingListApp.name"),
-      href: t("section2.projects.shoppingListApp.siteURL"),
+      href: getAnchor({ t, locale: language, key: "independent", project: "family-shopper" }),
       description: homeContent.projects.familyShopper,
       icon: "/images/family-shopper.svg"
     },
     {
       id: "projectodo",
       name: t("section2.projects.projectodo.name"),
-      href: t("section2.projects.projectodo.siteURL"),
+      href: getAnchor({ t, locale: language, key: "independent", project: "projectodo" }),
       description: homeContent.projects.projectodo,
       icon: "/images/projectodo.svg"
     },
     {
       id: "portfolio",
       name: "jaime-hyland.com",
-      href: getAnchor({ t, locale: language, key: "independent" }),
+      href: getAnchor({ t, locale: language, key: "independent", project: "portfolio" }),
       description: homeContent.projects.portfolio,
       icon: "/images/bee-favicon.svg"
     }

@@ -53,6 +53,16 @@
   portfolio has no `npm test` script; don't substitute tests from unrelated
   parts of the repository. Documentation-only changes generally don't
   require an application build or tests.
+- Be selective about verification: before running any check (test, build, or
+  browser check), consider whether it is genuinely relevant to the change and
+  what confidence it actually provides. Don't run these by default, especially
+  for minor presentational changes such as margins, font sizes, or font
+  weights. Use the lightest verification justified by the real risk, and skip
+  checks that can't reasonably catch a problem the change could introduce.
+- Don't open browser pages, take screenshots, or otherwise show visual
+  representations of the dev site during analysis or resolution; the user
+  reviews the running site themselves once the analysis or code change is
+  finished.
 - For substantial user-facing changes, record a concise manual check with
   preconditions, steps, and expected results. Include the affected locales,
   viewport sizes, or edge cases when relevant. Update an existing check
@@ -85,3 +95,8 @@
   standalone PowerShell `Set-Clipboard` call with a single-quoted here-string
   containing the exact report text. If the clipboard is unavailable, say so
   rather than claiming the copy succeeded.
+- Treat "copy the report to the clipboard" as a fixed end-of-turn step that
+  runs for every structured report, not something to recall case by case.
+  Immediately after the `Set-Clipboard` call, read the clipboard back (e.g.
+  `Get-Clipboard -Raw`) and confirm it actually contains the report before
+  telling the user it was copied; don't just assume the command succeeded.
