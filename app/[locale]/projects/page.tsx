@@ -33,12 +33,6 @@ const sectionEdgingProps = {
   backgroundClassName: USE_PALE_HEADER_BACKGROUND ? "bg-gray-100" : "bg-transparent"
 };
 
-// Extra breathing room below each section while it's expanded, collapsing
-// to nothing once it's closed again. Driven purely by CSS (:has()) against
-// the section's own toggle button, so no state needs to be lifted out of
-// CollapsibleSection.
-const sectionSpacingWrapperClassName = "[&:has(button[aria-expanded=true])]:mb-6";
-
 export default function ProjectsPage() {
   const t = useTranslations();
   const title = t("title");
@@ -81,7 +75,7 @@ export default function ProjectsPage() {
       <h1 className="text-3xl font-bold mb-6">{t("title")}</h1>
       <p className="mb-6">{t("projIntro")}</p>
 
-      <div className={sectionSpacingWrapperClassName}>
+      <div className="space-y-4">
       <CollapsibleSection
         id={t("portfolioAnchors.independent")}
         title={t("section2.title")}
@@ -364,9 +358,7 @@ export default function ProjectsPage() {
           </CollapsibleItem>
         </ul>
       </CollapsibleSection>
-      </div>
 
-      <div className={sectionSpacingWrapperClassName}>
       <CollapsibleSection
         key={`ciProjects-${otherSectionsOpen}`}
         id={t("portfolioAnchors.ciProjects")}
@@ -459,9 +451,7 @@ export default function ProjectsPage() {
           </li>
         </ul>
       </CollapsibleSection>
-      </div>
 
-      <div className={sectionSpacingWrapperClassName}>
       <CollapsibleSection
         key={`hackathons-${otherSectionsOpen}`}
         id={t("portfolioAnchors.hackathons")}
@@ -574,9 +564,7 @@ export default function ProjectsPage() {
           </li>
         </ul>
       </CollapsibleSection>
-      </div>
 
-      <div className={sectionSpacingWrapperClassName}>
       <CollapsibleSection
         key={`workProjects-${otherSectionsOpen}`}
         id={t("portfolioAnchors.workProjects")}
