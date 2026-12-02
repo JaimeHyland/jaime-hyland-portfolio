@@ -3,15 +3,18 @@
 
 import { useState, useId, ReactNode } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
+import { ProjectIcon } from "@/components/ProjectIcon";
 
 type Props = {
   title: string;
+  icon?: string;
   children: ReactNode;
   defaultOpen?: boolean;
 };
 
 export function CollapsibleItem({
   title,
+  icon,
   children,
   defaultOpen = false,
 }: Props) {
@@ -28,7 +31,10 @@ export function CollapsibleItem({
           aria-controls={contentId}
           className="w-full text-left flex items-center justify-between gap-3 py-2 px-2 font-semibold hover:bg-gray-50"
         >
-          {title}
+          <span className="flex items-center gap-2">
+            <ProjectIcon icon={icon} />
+            {title}
+          </span>
           {isOpen ? (
             <ChevronUp size={18} className="shrink-0" />
           ) : (

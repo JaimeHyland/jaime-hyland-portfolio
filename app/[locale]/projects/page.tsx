@@ -5,6 +5,7 @@ import { BadgeDisplay } from "../../../components/BadgeDisplay";
 import { CollapsibleSection } from "../../../components/CollapsibleSection";
 import { useTranslations } from "next-intl";
 import { CollapsibleItem } from "@/components/CollapsibleItem";
+import { ProjectIcon } from "@/components/ProjectIcon";
 
 export default function ProjectsPage() {
   const t = useTranslations();
@@ -24,7 +25,7 @@ export default function ProjectsPage() {
       <CollapsibleSection id={t("portfolioAnchors.independent")} title={t("section2.title")} backgroundClassName="bg-gray-300">
         <p className="mb-4 italic">{t("section2.description")}</p>
         <ul className="space-y-2">
-          <CollapsibleItem title={t("section2.projects.shoppingListApp.name")}>
+          <CollapsibleItem title={t("section2.projects.shoppingListApp.name")} icon="/images/family-shopper.svg">
             <strong>
               <ProjLink href={t("section2.projects.shoppingListApp.siteURL")}>
                 {t("section2.projects.shoppingListApp.liveText")}
@@ -89,7 +90,7 @@ export default function ProjectsPage() {
             </ProjLink>
             </strong>
           </CollapsibleItem>
-          <CollapsibleItem title={t("section2.projects.projectodo.name")}>
+          <CollapsibleItem title={t("section2.projects.projectodo.name")} icon="/images/projectodo.svg">
             <strong> 
               <ProjLink href={t("section2.projects.projectodo.siteURL")}>
                 {t("section2.projects.projectodo.liveText")}
@@ -133,7 +134,7 @@ export default function ProjectsPage() {
               </ProjLink>
             </strong>
           </CollapsibleItem>
-          <CollapsibleItem title={t("section2.projects.portfolio.name")}>
+          <CollapsibleItem title={t("section2.projects.portfolio.name")} icon="/images/bee-favicon.svg">
             <strong>
               <ProjLink href={t("section2.projects.portfolio.siteURL")}>
                 {t("section2.projects.portfolio.liveText")}
@@ -237,7 +238,7 @@ export default function ProjectsPage() {
               </ProjLink>
             </strong>
           </CollapsibleItem>
-          <CollapsibleItem title={t("section2.projects.language.name")}>
+          <CollapsibleItem title={t("section2.projects.language.name")} icon="/images/language-landscapes.svg">
             <strong>
               <ProjLink href={t("section2.projects.language.siteURL")}>
                 {t("section2.projects.language.liveText")}
@@ -285,11 +286,14 @@ export default function ProjectsPage() {
         <p className="mb-4">{t("section1.description")}</p>
         <ul className="space-y-4">
           <li>
-            <strong>
-              <ProjLink href={t("section1.projects.farming.siteURL")}>
-                {t("section1.projects.farming.name")}
-              </ProjLink>
-            </strong>{" "}
+            <span className="inline-flex items-center gap-2 align-middle">
+              <ProjectIcon icon="/images/farming-futures.svg" />
+              <strong>
+                <ProjLink href={t("section1.projects.farming.siteURL")}>
+                  {t("section1.projects.farming.name")}
+                </ProjLink>
+              </strong>
+            </span>{" "}
             – {t("section1.projects.farming.desc")}
             <br />
             <ProjLink href={t("section1.projects.farming.codebaseURL")}>
@@ -297,11 +301,14 @@ export default function ProjectsPage() {
             </ProjLink>
           </li>
           <li>
-            <strong>
-              <ProjLink href={t("section1.projects.acento.siteURL")}>
-                {t("section1.projects.acento.name")}
-              </ProjLink>
-            </strong>{" "}
+            <span className="inline-flex items-center gap-2 align-middle">
+              <ProjectIcon icon="/images/elacentoespanyol.svg" />
+              <strong>
+                <ProjLink href={t("section1.projects.acento.siteURL")}>
+                  {t("section1.projects.acento.name")}
+                </ProjLink>
+              </strong>
+            </span>{" "}
             – {t("section1.projects.acento.desc")}
             <br />
             <ProjLink href={t("section1.projects.acento.codebaseURL")}>
@@ -309,11 +316,14 @@ export default function ProjectsPage() {
             </ProjLink>
           </li>
           <li>
-            <strong>
-              <ProjLink href={t("section1.projects.witch.siteURL")}>
-                {t("section1.projects.witch.name")}
-              </ProjLink>
-            </strong>{" "}
+            <span className="inline-flex items-center gap-2 align-middle">
+              <ProjectIcon icon="/images/witch-hazel.svg" />
+              <strong>
+                <ProjLink href={t("section1.projects.witch.siteURL")}>
+                  {t("section1.projects.witch.name")}
+                </ProjLink>
+              </strong>
+            </span>{" "}
             – {t("section1.projects.witch.desc")}
             <br />
             <ProjLink href={t("section1.projects.witch.codebaseURL")}>
@@ -321,11 +331,14 @@ export default function ProjectsPage() {
             </ProjLink>
           </li>
           <li>
-            <strong>
-              <ProjLink href={t("section1.projects.family.siteURL")}>
-                {t("section1.projects.family.name")}
-              </ProjLink>
-            </strong>{" "}
+            <span className="inline-flex items-center gap-2 align-middle">
+              <ProjectIcon icon="/images/family-shopper.svg" />
+              <strong>
+                <ProjLink href={t("section1.projects.family.siteURL")}>
+                  {t("section1.projects.family.name")}
+                </ProjLink>
+              </strong>
+            </span>{" "}
             – {t("section1.projects.family.desc")}
             <br />
             <ProjLink href={t("section1.projects.family.codebaseURL")}>
@@ -333,11 +346,14 @@ export default function ProjectsPage() {
             </ProjLink>
           </li>
           <li>
-            <strong>
-              <ProjLink href={t("section1.projects.mellifera.siteURL")}>
-                {t("section1.projects.mellifera.name")}
-              </ProjLink>
-            </strong>
+            <span className="inline-flex items-center gap-2 align-middle">
+              <ProjectIcon icon="/images/mellifera.svg"  />
+              <strong>
+                <ProjLink href={t("section1.projects.mellifera.siteURL")}>
+                  {t("section1.projects.mellifera.name")}
+                </ProjLink>
+              </strong>
+            </span>
             <p>{t("section1.projects.mellifera.desc")}</p>
             <ProjLink href={t("section1.projects.mellifera.codebaseURL")}>
               {t("section1.projects.mellifera.codebaseText")}
@@ -352,11 +368,14 @@ export default function ProjectsPage() {
         <ul className="space-y-6">
           <li className="flex flex-col sm:flex-row sm:justify-between sm:items-center">
             <div>
-              <strong>
-                <ProjLink href={t("section3.projects.techbuddy.siteURL")}>
-                  {t("section3.projects.techbuddy.name")}
-                </ProjLink>
-              </strong>
+              <span className="inline-flex items-center gap-2 align-middle">
+                <ProjectIcon icon="/images/tech_buddy.svg" />
+                <strong>
+                  <ProjLink href={t("section3.projects.techbuddy.siteURL")}>
+                    {t("section3.projects.techbuddy.name")}
+                  </ProjLink>
+                </strong>
+              </span>
               <br />
               <em>{t("section3.projects.techbuddy.desc")}</em>
               <br />
@@ -375,11 +394,14 @@ export default function ProjectsPage() {
           </li>
           <li className="flex flex-col sm:flex-row sm:justify-between sm:items-center">
             <div className="flex-grow">
-              <strong>
-                <ProjLink href={t("section3.projects.shegitsit.siteURL")}>
-                  {t("section3.projects.shegitsit.name")}
-                </ProjLink>
-              </strong>
+              <span className="inline-flex items-center gap-2 align-middle">
+                <ProjectIcon icon="/images/she-gits-it.svg" />
+                <strong>
+                  <ProjLink href={t("section3.projects.shegitsit.siteURL")}>
+                    {t("section3.projects.shegitsit.name")}
+                  </ProjLink>
+                </strong>
+              </span>
               <br />
               <em>{t("section3.projects.shegitsit.desc")}</em>
               <br />
@@ -399,11 +421,14 @@ export default function ProjectsPage() {
           </li>
           <li className="flex flex-col sm:flex-row sm:justify-between sm:items-center">
             <div>
-              <strong>
-                <ProjLink href={t("section3.projects.sparksync.siteURL")}>
-                  {t("section3.projects.sparksync.name")}
-                </ProjLink>
-              </strong>
+              <span className="inline-flex items-center gap-2 align-middle">
+                <ProjectIcon icon="/images/sparksync.svg" />
+                <strong>
+                  <ProjLink href={t("section3.projects.sparksync.siteURL")}>
+                    {t("section3.projects.sparksync.name")}
+                  </ProjLink>
+                </strong>
+              </span>
               <br />
               <em>{t("section3.projects.sparksync.desc")}</em>
               <br />
@@ -422,7 +447,10 @@ export default function ProjectsPage() {
           </li>
           <li className="flex justify-between items-center">
             <div>
-              <strong>{t("section3.projects.co2nscious.name")}</strong>
+              <span className="inline-flex items-center gap-2 align-middle">
+                <ProjectIcon />
+                <strong>{t("section3.projects.co2nscious.name")}</strong>
+              </span>
               <br />
               <em>{t("section3.projects.co2nscious.desc")}</em>
               <br />
