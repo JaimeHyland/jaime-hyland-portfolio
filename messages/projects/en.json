@@ -213,7 +213,8 @@
         "codebaseText": "GitHub repository",
         "codebaseURL": "https://github.com/JaimeHyland/language-landscapes",
         "desc1": "This is a legacy CakePHP project. It was originally designed and developed more than a decade ago by a skilled third party following my instructions. I now manage it. I have broken and fixed it again several times. At some stage in the future I intend to refactor it to a more modern framework, but at the moment it is not responsive.",
-        "desc2": "It used to be hosted by GoDaddy, but for reasons of price and customer service, I moved it this summer to a German provider called Strato.  The language-landscapes identity is currently not providing any service, but I may soon redsign it updated technologies to advertise my web development services."
+        "desc2": "It used to be hosted by GoDaddy, but for reasons of price and customer service, I moved it this summer to a German provider called Strato.  The language-landscapes identity is currently not providing any service, but I may soon redsign it updated technologies to advertise my web development services.",
+        "desc3": "The site is no longer actively maintained, so the contact form has been disabled. I plan to revamp the site using updated technologies to better showcase my web development services."
       },
       "pdf-merger": {
         "name": "Local PDF Merger",

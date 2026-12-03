@@ -318,7 +318,8 @@ export default function ProjectsPage() {
               </ProjLink>
             </p>
             <p className="mb-4">{t("section2.projects.language.desc1")}</p>
-            <p>{t("section2.projects.language.desc2")}</p>
+            <p className="mb-4">{t("section2.projects.language.desc2")}</p>
+            <p className="mb-4">{t("section2.projects.language.desc3")}</p>
             <p className="mt-2 mb-2 text-base font-semibold">
               <ProjLink href={t("section2.projects.language.codebaseURL")}>
                 {t("section2.projects.language.codebaseText")}

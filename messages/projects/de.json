@@ -212,7 +212,8 @@
         "codebaseText": "GitHub-Repository",
         "codebaseURL": "https://github.com/JaimeHyland/language-landscapes",
         "desc1": "Dies ist ein älteres CakePHP-Projekt, das ursprünglich von einer externen Fachkraft nach meinen Vorgaben entwickelt wurde. Ich verwalte es inzwischen selbst – inklusive mehrmaliger Reparaturen. Eine spätere Migration auf ein modernes Framework ist geplant. Aktuell ist die Seite nicht responsive.",
-        "desc2": "Derzeit liegt das Hosting bei GoDaddy, aber aufgrund von Kosten und Servicequalität plane ich, es im Zuge der Neustrukturierung zu einem anderen Anbieter zu verlagern."
+        "desc2": "Derzeit liegt das Hosting bei GoDaddy, aber aufgrund von Kosten und Servicequalität plane ich, es im Zuge der Neustrukturierung zu einem anderen Anbieter zu verlagern.",
+        "desc3": "Die Seite wird nicht mehr aktiv gepflegt, daher wurde das Kontaktformular deaktiviert. Ich plane, die Seite mit aktualisierten Technologien zu überarbeiten, um meine Webentwicklungsdienstleistungen besser zu präsentieren."
       },
       "pdf-merger": {
         "name": "Local PDF Merger",
