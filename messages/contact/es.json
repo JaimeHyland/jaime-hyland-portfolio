@@ -38,5 +38,29 @@
   "websiteURL": "https://jaime-hyland.com",
   "linkedinLabel": "LinkedIn",
   "linkedinName": "language-landscapes",
-  "linkedinURL": "https://www.linkedin.com/in/language-landscapes/"
+  "linkedinURL": "https://www.linkedin.com/in/language-landscapes/",
+  "contactForm": {
+    "heading": "Ponte en contacto",
+    "intro": "Rellena el siguiente formulario y te responderé en cuanto me sea posible.",
+    "nameLabel": "Nombre",
+    "emailLabel": "Correo electrónico",
+    "subjectLabel": "Asunto",
+    "messageLabel": "Mensaje",
+    "submit": "Enviar mensaje",
+    "submitting": "Enviando…",
+    "successMessage": "Muchas gracias. Tu mensaje se ha enviado correctamente. Te responderé en cuanto me sea posible.",
+    "sendAnotherMessageHint": "Si quieres enviar otro mensaje, actualiza esta página.",
+    "validationErrorMessage": "Corrige los campos señalados e inténtalo de nuevo.",
+    "rateLimitedMessage": "Has enviado varios mensajes en un breve espacio de tiempo. Espera unos minutos antes de volver a intentarlo.",
+    "deliveryErrorMessage": "Lo siento, no se ha podido entregar tu mensaje. Inténtalo más tarde o utiliza alguno de los otros datos de contacto que aparecen abajo.",
+    "networkErrorMessage": "Lo siento, ha ocurrido un problema al enviar tu mensaje. Comprueba tu conexión e inténtalo de nuevo.",
+    "privacyNotice": "Utilizo la información que facilitas aquí exclusivamente para responder a tu consulta. Tu mensaje se envía a mi dirección de correo electrónico de contacto y no se utiliza para ningún otro fin ni se comunica a terceros para sus propios fines. Para saber quién es el responsable de este sitio web y cómo puedes contactar conmigo en relación con la protección de datos, consulta el <link>Aviso legal</link>.",
+    "alternativeIntro": "También puedes ponerte en contacto conmigo directamente:",
+    "honeypotLabel": "Deja este campo en blanco",
+    "errors": {
+      "required": "Este campo es obligatorio.",
+      "tooLong": "El texto es demasiado largo.",
+      "invalidEmail": "Introduce una dirección de correo electrónico válida."
+    }
+  }
 }

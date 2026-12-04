@@ -38,5 +38,29 @@
   "websiteURL": "https://jaime-hyland.com",
   "linkedinLabel": "LinkedIn",
   "linkedinName": "language-landscapes",
-  "linkedinURL": "https://www.linkedin.com/in/language-landscapes/"
+  "linkedinURL": "https://www.linkedin.com/in/language-landscapes/",
+  "contactForm": {
+    "heading": "Kontakt aufnehmen",
+    "intro": "Füll einfach das folgende Formular aus. Ich melde mich so bald wie möglich bei dir.",
+    "nameLabel": "Name",
+    "emailLabel": "E-Mail-Adresse",
+    "subjectLabel": "Betreff",
+    "messageLabel": "Nachricht",
+    "submit": "Nachricht senden",
+    "submitting": "Wird gesendet …",
+    "successMessage": "Vielen Dank! Deine Nachricht wurde gesendet. Ich melde mich so bald wie möglich bei dir.",
+    "sendAnotherMessageHint": "Wenn du eine weitere Nachricht senden möchtest, aktualisiere diese Seite.",
+    "validationErrorMessage": "Bitte korrigiere die markierten Felder und versuche es erneut.",
+    "rateLimitedMessage": "Du hast innerhalb kurzer Zeit mehrere Nachrichten gesendet. Bitte warte ein paar Minuten und versuche es dann erneut.",
+    "deliveryErrorMessage": "Leider konnte deine Nachricht nicht zugestellt werden. Bitte versuche es später noch einmal oder nutze eine der unten angegebenen Kontaktmöglichkeiten.",
+    "networkErrorMessage": "Beim Senden deiner Nachricht ist leider etwas schiefgelaufen. Bitte überprüfe deine Internetverbindung und versuche es erneut.",
+    "privacyNotice": "Ich verwende die von dir angegebenen Informationen ausschließlich, um deine Anfrage zu beantworten. Deine Nachricht wird an meine Kontakt-E-Mail-Adresse gesendet und weder für andere Zwecke verwendet noch an Dritte zu deren eigenen Zwecken weitergegeben. Informationen darüber, wer für diese Website verantwortlich ist und wie du mich zum Thema Datenschutz erreichen kannst, findest du im <link>Impressum</link>",
+    "alternativeIntro": "Du kannst mich auch direkt erreichen:",
+    "honeypotLabel": "Dieses Feld bitte leer lassen",
+    "errors": {
+      "required": "Dieses Feld muss ausgefüllt werden.",
+      "tooLong": "Der Inhalt ist zu lang.",
+      "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein."
+    }
+  }
 }
