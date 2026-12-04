@@ -25,10 +25,10 @@ export default function ImpressumPage() {
       <p className="mb-2">
         <strong>{t("emailLabel")}:</strong>{" "}
         <a
-          href="mailto:jaime.hyland@language.landscapes.com"
+          href="mailto:jaime.hyland@language-landscapes.com"
           className="underline"
         >
-          jaime.hyland@language.landscapes.com
+          jaime.hyland@language-landscapes.com
         </a>
       </p>
 
