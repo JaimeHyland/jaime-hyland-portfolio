@@ -31,7 +31,7 @@
       "heading": "Algunos proyectos recientes",
       "familyShopper": "Una aplicación full-stack de compras familiares que he llevado de un proyecto inicial a un producto más completo. He diseñado la arquitectura con Django y PostgreSQL, implementado la lógica de negocio y construido la interfaz web. Ahora la estoy ampliando con un cliente en React Native, mientras sigo trabajando en las pruebas y el refinamiento junto a una especialista en UX y un probador manual.",
       "projectodo": "Una aplicación web multilingüe para un colectivo musical local, que combina un frontend en Next.js con un backend en Django. Utilicé el middleware de Next.js como proxy entre ambos, lo que permite que el frontend se comunique con el backend sin toparse con las restricciones de origen cruzado del navegador.",
-      "portfoio" : "Mi propio sitio de portfolio y currículum multilingüe (el sitio que estás viendo ahora), construido con Next.js, React y TypeScript. Implementé un middleware personalizado para superar las limitaciones del enrutamiento internacionalizado de Next.js, lo que permite URLs totalmente localizadas conservando palabras clave SEO específicas de cada página en las versiones en inglés, alemán y español."
+      "portfolio": "Mi propio sitio de portfolio y currículum multilingüe (el sitio que estás viendo ahora), construido con Next.js, React y TypeScript. Implementé un middleware personalizado para superar las limitaciones del enrutamiento internacionalizado de Next.js, lo que permite URLs totalmente localizadas conservando palabras clave SEO específicas de cada página en las versiones en inglés, alemán y español."
     },
     "aiApproach": {
       "heading": "Cómo trabajo con la IA",
