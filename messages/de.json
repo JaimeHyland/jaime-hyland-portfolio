@@ -28,10 +28,10 @@
       "less": "weniger…"
     },
     "projects": {
-      "heading": "Lorem ipsum",
-      "familyShopper": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "projectodo": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "portfolio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      "heading": "Einige aktuelle Projekte",
+      "familyShopper": "Eine Full-Stack-Anwendung für die Familien-Einkaufsplanung, die ich von einem ersten Projekt zu einem ausgereifteren Produkt weiterentwickelt habe. Ich habe die Architektur mit Django und PostgreSQL entworfen, die Geschäftslogik implementiert und die Weboberfläche gebaut. Derzeit erweitere ich sie um einen React-Native-Client, während ich gemeinsam mit einer UX-Spezialistin und einem manuellen Tester weiter an Tests und Feinschliff arbeite.",
+      "projectodo": "Eine mehrsprachige Webanwendung für ein lokales Musikkollektiv, die ein Next.js-Frontend mit einem Django-Backend verbindet. Ich habe die Next.js-Middleware als Proxy zwischen beiden eingesetzt, sodass das Frontend mit dem Backend kommunizieren kann, ohne auf die Cross-Origin-Beschränkungen des Browsers zu stoßen.",
+      "portfolio": "Meine eigene mehrsprachige Portfolio- und Lebenslauf-Website (die Seite, die du dir gerade ansiehst), entwickelt mit Next.js, React und TypeScript. Ich habe eine eigene Middleware implementiert, um die Einschränkungen des internationalisierten Routings von Next.js zu überwinden, sodass vollständig lokalisierte URLs möglich sind, während seitenspezifische SEO-Schlüsselwörter in der englischen, deutschen und spanischen Version erhalten bleiben."
     },
     "aiApproach": {
       "heading": "Wie ich mit KI arbeite",
