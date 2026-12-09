@@ -217,13 +217,13 @@
         "desc3": "The site is no longer actively maintained, so the contact form has been disabled. I plan to revamp the site using updated technologies to better showcase my web development services."
       },
       "pdf-merger": {
-        "name": "Local PDF Merger",
+        "name": "Local PDF Tools",
         "liveText": "Link to live site",
         "siteURL": "https://pdf-merge-app-five.vercel.app/",
         "codebaseText": "GitHub repository",
         "codebaseURL": "https://github.com/JaimeHyland/pdf_merge_app/",
-        "desc1": "This project is in its very early stages. At present it's simply a minimal Next.js harness for a pdf-lib routine (pdf-lib itself being a typescript library containing useful components for handling pdf files). While primitive, the app works. You can try it out if you like (use the shift or control key to choose more than one modestly sized pdf file). Inspired by some mixed experiences I have recently had trying to merge pdf files for my job search effort and by the strong interest in privacy of German consumers in particular, I've decided to attempt to build an app that merges pdf files without requiring the user to upload their private files and then download the final merged file.",
-        "desc2": "It will develop over time. You can follow my progress by watching this space."
+        "desc1": "A small collection of browser-based PDF tools: merge documents, reorder pages, delete pages and split PDFs. Files are processed locally in your browser, without having to upload private documents to a server. The project grew out of some frustrating experiences with online PDF services and a desire to offer straightforward alternatives that respect users' privacy. This is an early proof of concept, but all four operations are implemented and available to try.",
+        "desc2": "Built with AI assistance over an afternoon, with the recorded development work spanning approximately three hours. The project will evolve as I test and improve it."
       },
       "shopify-prototype": {
         "name": "Shopify prototype",

@@ -214,15 +214,15 @@
         "desc1": "Este es un proyecto heredado de CakePHP. Fue diseñado y desarrollado originalmente hace más de una década por un tercero cualificado siguiendo mis instrucciones. Ahora lo gestiono yo. Lo he roto y arreglado varias veces. En algún momento del futuro tengo la intención de refactorizarlo hacia un marco más moderno, pero por el momento no es responsivo a pantallas de teléfonos móviles.",
         "desc2": "Actualmente está alojado por GoDaddy, pero por razones de precio y servicio al cliente, tengo la intención de trasladarlo a otro proveedor como parte de mi esfuerzo de refactorización más amplio.",
         "desc3": "El sitio ya no se mantiene activamente, por lo que el formulario de contacto ha sido deshabilitado. Planeo renovar el sitio utilizando tecnologías actualizadas para mostrar mejor mis servicios de desarrollo web."
-      },
+      },  
       "pdf-merger": {
-        "name": "Local PDF Merger",
-        "liveText": "Enlace al sitio en vivo",
+        "name": "Herramientas PDF locales",
+        "liveText": "Enlace a la web",
         "siteURL": "https://pdf-merge-app-five.vercel.app/",
-        "codebaseText": "Repositorio en GitHub",
+        "codebaseText": "Repositorio de GitHub",
         "codebaseURL": "https://github.com/JaimeHyland/pdf_merge_app/",
-        "desc1": "Este proyecto está aún en una etapa muy temprana. Actualmente es simplemente una estructura mínima en Next.js para una rutina basada en pdf-lib (una biblioteca de TypeScript con componentes útiles para manejar archivos PDF). Aunque es primitiva, la aplicación funciona. Puedes probarla si quieres (usa la tecla shift o control para seleccionar más de un archivo PDF de tamaño moderado). Inspirado por algunas experiencias mixtas que tuve recientemente al intentar fusionar archivos PDF para mi búsqueda de empleo, y por el gran interés en la privacidad que tienen especialmente los consumidores alemanes, he decidido intentar crear una aplicación que fusione archivos PDF sin requerir que el usuario cargue sus archivos privados ni que tenga que descargar el archivo fusionado final.",
-        "desc2": "La aplicación irá evolucionando con el tiempo. Puedes seguir mi progreso observando este espacio."
+        "desc1": "Una pequeña colección de herramientas PDF que funcionan en el navegador: unir documentos, reordenar páginas, eliminar páginas y dividir archivos PDF. Los archivos se procesan directamente en el navegador, sin necesidad de subir documentos privados a un servidor. El proyecto surgió de algunas experiencias frustrantes con servicios PDF en línea y del deseo de ofrecer alternativas sencillas que respeten la privacidad de los usuarios. Todavía es una prueba de concepto en una fase inicial, pero las cuatro funciones ya están implementadas y se pueden probar.",
+        "desc2": "Desarrollado con ayuda de IA en una tarde, con un tiempo de trabajo documentado de aproximadamente tres horas. El proyecto irá evolucionando a medida que lo pruebe y mejore."
       },
       "shopify-prototype": {
         "name": "Prototipo de Shopify",
