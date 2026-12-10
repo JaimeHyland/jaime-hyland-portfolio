@@ -2,7 +2,7 @@ import { ReactNode } from "react";
 import { generatePageMetadata } from "@/lib/meta";
 import SlugRedirector from "../SlugRedirector";
 
-export async function generateMetadata({ params }: { params: { locale: string } }) {
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const resolved = await params;
   
   return generatePageMetadata("projects", resolved.locale);
