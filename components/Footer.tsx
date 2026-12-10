@@ -41,17 +41,17 @@ export default function Footer({ locale }: FooterProps) {
   return (
     <>
       {/* Footer */}
-      <footer className="mt-auto border-t py-8 text-center text-sm text-gray-600 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1),0_-2px_4px_-2px_rgba(0,0,0,0.1)] border-gray-200">
-        <div className="space-x-4">
+      <footer className="mt-auto border-t px-4 py-8 text-center text-sm text-gray-600 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1),0_-2px_4px_-2px_rgba(0,0,0,0.1)] border-gray-200">
+        <div className="flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap">
           <Link
             href={`/${locale}/impressum`}
-            className="underline font-semibold hover:text-gray-900 transition-colors duration-150"
+            className="inline-flex min-h-11 max-w-full items-center justify-center px-3 py-2 text-center break-words underline font-semibold hover:text-gray-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 transition-colors duration-150"
           >
             {t("impressum")}
           </Link>
           <button
             onClick={openPrivacyModal}
-            className="px-3 py-1 bg-slate-600 text-white rounded hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-1 transition-colors duration-150"
+            className="min-h-11 max-w-full px-3 py-2 break-words bg-slate-600 text-white rounded hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-1 transition-colors duration-150"
           >
             {t("managePrivacySettings")}
           </button>
