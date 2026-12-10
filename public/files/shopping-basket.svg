@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="1256" viewBox="0 0 1256 1256" role="img" aria-labelledby="title">
+  <title id="title">Family Shopper wire shopping basket</title>
+  <rect width="1256" height="1256" rx="132" fill="#F4F1E7"/>
+  <g fill="none" stroke="#2E5147" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M336 542V328a114 114 0 0 1 114-114h356a114 114 0 0 1 114 114v214" stroke-width="84"/>
+    <path d="M207 574l133 433q14 45 60 45h456q46 0 60-45l133-433" stroke-width="76"/>
+    <path d="M466 596l47 454m277-454-47 454M288 824h680" stroke-width="58"/>
+    <path d="M154 560h948" stroke-width="108"/>
+  </g>
+</svg>

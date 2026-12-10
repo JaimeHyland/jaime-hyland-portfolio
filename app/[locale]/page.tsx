@@ -36,7 +36,7 @@ export default async function HomePage() {
       name: t("section2.projects.shoppingListApp.name"),
       href: getAnchor({ t, locale: language, key: "independent", project: "family-shopper" }),
       description: homeContent.projects.familyShopper,
-      icon: "/images/family-shopper.svg"
+      icon: "/images/shopping-basket.svg"
     },
     {
       id: "projectodo",

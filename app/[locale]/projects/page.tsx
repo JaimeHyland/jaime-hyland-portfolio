@@ -87,7 +87,7 @@ export default function ProjectsPage() {
           <CollapsibleItem
             key={`shoppingListApp-${deepLinkItemKey === "shoppingListApp"}`}
             title={t("section2.projects.shoppingListApp.name")}
-            icon="/images/family-shopper.svg"
+            icon="/images/shopping-basket.svg"
             defaultOpen={deepLinkItemKey === "shoppingListApp"}
           >
             <p className="mt-2 mb-2 text-base font-semibold">
@@ -420,7 +420,7 @@ export default function ProjectsPage() {
           </li>
           <li>
             <span className="inline-flex items-center gap-2 align-middle">
-              <ProjectIcon icon="/images/family-shopper.svg" />
+              <ProjectIcon icon="/images/shopping-basket.svg" />
               <strong>
                 <ProjLink href={t("section1.projects.family.siteURL")}>
                   {t("section1.projects.family.name")}
