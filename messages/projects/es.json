@@ -178,7 +178,7 @@
         "siteURL": "https://jaime-hyland.com/",
         "codebaseText": "Repositorio en GitHub",
         "codebaseURL": "https://github.com/JaimeHyland/jaime-hyland-portfolio",
-        "desc1": "Este proyecto es el sitio que estás viendo ahora mismo. Es un portafolio profesional y multilingüe desarrollado en <bold>TypeScript</bold> utilizando <bold>Next.js</bold>, <bold>Tailwind CSS</bold> y <bold>next-intl</bold>, diseñado para mostrar mi experiencia en localización de software, redacción técnica y desarrollo de software.",
+        "desc1": "Este portfolio es un sitio multilingüe en Next.js creado con TypeScript, Tailwind CSS y next-intl. La mayoría de las páginas se generan durante la compilación. El formulario de contacto utiliza una API del lado del servidor dentro de la misma aplicación Next.js para validar los envíos, limitar las solicitudes repetidas y enviar correos mediante SMTP con Nodemailer.",
         "desc2": "El sitio incluye:",
         "features": [
           "Un currículum estructurado e interactivo",

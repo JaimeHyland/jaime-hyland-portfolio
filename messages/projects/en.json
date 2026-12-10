@@ -179,7 +179,7 @@
         "siteURL": "https://jaime-hyland.com/",
         "codebaseText": "GitHub repository",
         "codebaseURL": "https://github.com/JaimeHyland/jaime-hyland-portfolio",
-        "desc1": "This project is the site you're looking at now. It's a professional, multilingual portfolio built in <bold>TypeScript</bold> using <bold>Next.js</bold>, <bold>Tailwind CSS</bold>, and <bold>next-intl</bold>, designed to showcase my background in software localization, technical writing, and software development.",
+        "desc1": "This portfolio is a multilingual Next.js site built with TypeScript, Tailwind CSS and next-intl. Most pages are generated at build time. The contact form uses a server-side API within the same Next.js app to validate submissions, limit repeated requests and send email via SMTP using Nodemailer.",
         "desc2": "The site features:",
         "features": [
           "A structured, interactive CV",
@@ -188,7 +188,7 @@
           "Clean, accessible design",
           "Fully responsive",
           "Automatic generation of meta nodes on homepage for SEO; a sitemap and robots.txt",
-          "Impressum (Legal disclosure), also fully loWcalized",
+          "Impressum (Legal disclosure), also fully localized",
           "Note the correct localization of UI URLs. Due to next.js' limitations, this required a hybrid client-server-side solution combining redirects, server-rendering and client-side final adjustment. All URLs, including for internal anchor-based links, are now fully localized.",
           "Integrated Vercel analytics, with banner consent form and data privacy management modal"
         ],

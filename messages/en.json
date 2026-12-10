@@ -32,7 +32,7 @@
       "subtitle": "What I’m up to at the moment",
       "familyShopper": "A full-stack family shopping application that I've developed from an initial project into a more substantial product. I've designed the Django and PostgreSQL architecture, implemented the business logic and built the web interface. I'm now extending it with a React Native client, while continuing to work on testing and refinement with a UX specialist and a manual tester.",
       "projectodo": "A multilingual web application for a local music collective, combining a Next.js frontend with a Django backend. I used Next.js middleware as a proxy between the two, allowing the frontend to communicate with the backend without running into browser cross-origin restrictions.",
-      "portfolio": "My own multilingual portfolio and CV site (the site you're now looking at), built with Next.js, React and TypeScript. I implemented custom middleware to overcome limitations in Next.js internationalized routing, allowing fully localized URLs while retaining page-specific SEO keywords across the English, German and Spanish versions."
+      "portfolio": "My own multilingual portfolio and CV site (the site you're now looking at), built with Next.js, React and TypeScript. I implemented custom middleware to overcome limitations in Next.js internationalized routing, allowing fully localized URLs while retaining page-specific SEO keywords across the English, German and Spanish versions. It also has a server-side contact API."
     },
     "aboutMe": "A bit about me",
     "aboutMeSubtitle": "Working, contributing, growing",
