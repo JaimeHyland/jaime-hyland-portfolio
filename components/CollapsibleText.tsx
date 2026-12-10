@@ -9,13 +9,14 @@ type Props = {
   className: string;
   more: string;
   less: string;
+  teaserEllipsis?: boolean;
 };
 
-export default function CollapsibleText({ textId, text, teaser, className, more, less }: Props) {
+export default function CollapsibleText({ textId, text, teaser, className, more, less, teaserEllipsis = false }: Props) {
   const [expanded, setExpanded] = useState(false);
 
   const canExpand = teaser !== text.trimEnd();
-  const visibleText = expanded || !canExpand ? text : teaser;
+  const visibleText = expanded || !canExpand ? text : `${teaser}${teaserEllipsis ? "\u00a0…" : ""}`;
   const toggle = canExpand && (
     <button
       type="button"

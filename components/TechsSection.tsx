@@ -145,12 +145,17 @@ const TECH_GROUPS: { id: TechGroupId; keys: string[] }[] = [
 export default function TechsSection({ locale }: TechsSectionProps) {
   const messages = messagesMap[locale as "en" | "es" | "de"] || messagesEn;
   const techsSection = messages.techsSection;
+  const [isMobile, setIsMobile] = useState<boolean | null>(null);
 
   const [modal, setModal] = useState<ModalState>({
     open: false,
     title: "",
     description: ""
   });
+
+  useEffect(() => {
+    setIsMobile(window.matchMedia("(max-width: 639px)").matches);
+  }, []);
 
   useEffect(() => {
     const handler = (e: Event) => {
@@ -172,12 +177,12 @@ export default function TechsSection({ locale }: TechsSectionProps) {
 
   return (
     <div className="space-y-6">
-      <ul>
+      {isMobile !== null && <ul>
         {TECH_GROUPS.map((group) => (
           <CollapsibleItem
             key={group.id}
             title={techsSection.groups[group.id]}
-            defaultOpen={group.id !== "legacy"}
+            defaultOpen={!isMobile && group.id !== "legacy"}
             showIcon={false}
           >
             <div className="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-4 gap-x-4 gap-y-6 justify-items-center text-gray-800">
@@ -187,7 +192,7 @@ export default function TechsSection({ locale }: TechsSectionProps) {
             </div>
           </CollapsibleItem>
         ))}
-      </ul>
+      </ul>}
 
       <TechsModal
         open={modal.open}

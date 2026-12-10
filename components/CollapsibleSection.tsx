@@ -1,10 +1,11 @@
 "use client";
 
-import { useState, useId, ReactNode } from "react";
+import { useState, useEffect, useId, ReactNode } from "react";
 import { ChevronDown, ChevronUp, LucideIcon } from "lucide-react";
 
 type Props = {
   title: string;
+  headingClassName?: string;
   backgroundClassName?: string;
   framed?: boolean;
   // When true, applies a rounded, bordered frame (matching `framed`'s corner
@@ -16,6 +17,7 @@ type Props = {
   subtext?: string;
   children: ReactNode;
   defaultOpen?: boolean;
+  defaultOpenOnDesktop?: boolean;
   id?: string;
   // Optional leading icon shown to the left of the title, e.g. `Code2` from
   // lucide-react. Left undefined, no icon is rendered (existing behaviour).
@@ -24,17 +26,25 @@ type Props = {
 
 export function CollapsibleSection({
   title,
+  headingClassName = "text-xl font-semibold",
   backgroundClassName = "bg-transparent",
   framed = false,
   framedHeading = false,
   subtext,
   children,
   defaultOpen,
+  defaultOpenOnDesktop = false,
   id,
   icon: Icon
 }: Props) {
-  const [isOpen, setIsOpen] = useState<boolean>(defaultOpen ?? true);
+  const [isOpen, setIsOpen] = useState<boolean | null>(defaultOpenOnDesktop ? null : (defaultOpen ?? true));
   const contentId = useId();
+
+  useEffect(() => {
+    if (defaultOpenOnDesktop) {
+      setIsOpen((current) => current ?? window.matchMedia("(min-width: 640px)").matches);
+    }
+  }, [defaultOpenOnDesktop]);
 
   const headerEdgingClassName = framed
     ? ""
@@ -48,12 +58,12 @@ export function CollapsibleSection({
   return (
     <section className={framed ? "rounded-xl border border-gray-300 overflow-hidden" : undefined}>
       <div className={`${headerEdgingClassName}${backgroundClassName}`}>
-        <h2 id={id} className="text-xl font-semibold">
+        <h2 id={id} className={headingClassName}>
           <button
             type="button"
-            aria-expanded={isOpen}
+            aria-expanded={isOpen ?? false}
             aria-controls={contentId}
-            onClick={() => setIsOpen(!isOpen)}
+            onClick={() => setIsOpen((current) => !(current ?? false))}
             className="w-full text-left py-2 px-3 flex items-center justify-between"
           >
             <span className="flex items-center gap-3 sm:gap-4">

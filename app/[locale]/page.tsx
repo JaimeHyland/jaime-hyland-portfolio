@@ -72,9 +72,8 @@ export default async function HomePage() {
       </section>
 
       <div className="mb-16 grid gap-x-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
-        <h2 id="home-projects-heading" className="text-2xl font-semibold mb-4 text-center lg:col-start-1 lg:row-start-1">{homeContent.projects.heading}</h2>
-        <div className="space-y-10 lg:col-start-1 lg:row-start-2">
-          <section aria-labelledby="home-projects-heading">
+        <div className="space-y-10 lg:col-start-1 lg:row-start-1">
+          <CollapsibleSection id="home-projects-heading" title={homeContent.projects.heading} subtext={homeContent.projects.subtitle} headingClassName="text-2xl font-semibold" defaultOpenOnDesktop>
             <ul className="space-y-3">
               {featuredProjects.map((project) => (
                 <li key={project.id} className="rounded-xl border border-gray-300 p-4">
@@ -92,32 +91,47 @@ export default async function HomePage() {
                 </li>
               ))}
             </ul>
-          </section>
+          </CollapsibleSection>
 
-          <section>
-            <h2 className="text-2xl font-semibold mb-4">{homeContent.aiApproach.heading}</h2>
+          <CollapsibleSection title={homeContent.aboutMe} subtext={homeContent.aboutMeSubtitle} headingClassName="text-2xl font-semibold" defaultOpenOnDesktop>
+            <section>
+            <h3 className="text-xl font-semibold mb-4">{homeContent.aiApproach.heading}</h3>
             <CollapsibleText
               textId="home-ai-approach-text"
+              teaserEllipsis
               text={homeContent.aiApproach.description}
               teaser={firstSentence(homeContent.aiApproach.description)}
               className="text-lg text-gray-700"
               {...homeContent.introductionControls}
             />
-          </section>
+            </section>
 
-          <section>
-            <h2 className="text-2xl font-semibold mb-4">{homeContent.careerPath.heading}</h2>
+            <section>
+            <h3 className="text-xl font-semibold mb-4 mt-10">{homeContent.careerPath.heading}</h3>
             <CollapsibleText
               textId="home-career-path-text"
+              teaserEllipsis
               text={homeContent.careerPath.description}
               teaser={firstSentence(homeContent.careerPath.description)}
               className="text-lg text-gray-700"
               {...homeContent.introductionControls}
             />
-          </section>
+            </section>
+            <section>
+              <h3 className="text-xl font-semibold mb-4 mt-10">{homeContent.futureDirection.heading}</h3>
+              <CollapsibleText
+                textId="home-future-direction-text"
+                teaserEllipsis
+                text={homeContent.futureDirection.description}
+                teaser={firstSentence(homeContent.futureDirection.description)}
+                className="text-lg text-gray-700"
+                {...homeContent.introductionControls}
+              />
+            </section>
+          </CollapsibleSection>
         </div>
 
-        <aside className="mt-10 space-y-4 lg:col-start-2 lg:row-start-2 lg:mt-0">
+        <aside className="mt-10 space-y-4 lg:col-start-2 lg:row-start-1 lg:mt-0">
           <CollapsibleSection title={homeContent.techStack} subtext={techsSection.heading} defaultOpen={false} framed>
             <TechsSection locale={language} />
           </CollapsibleSection>
