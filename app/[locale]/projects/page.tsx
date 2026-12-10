@@ -326,7 +326,7 @@ export default function ProjectsPage() {
               </ProjLink>
             </p>
           </CollapsibleItem>
-          <CollapsibleItem title={t("section2.projects.pdf-merger.name")}>
+          <CollapsibleItem title={t("section2.projects.pdf-merger.name")} icon="/images/pdf-merge-app.svg">
             <p className="mt-2 mb-2 text-base font-semibold">
               <ProjLink href={t("section2.projects.pdf-merger.siteURL")}>
                 {t("section2.projects.pdf-merger.liveText")}
