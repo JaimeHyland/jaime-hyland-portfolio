@@ -60,9 +60,9 @@
   weights. Use the lightest verification justified by the real risk, and skip
   checks that can't reasonably catch a problem the change could introduce.
 - Don't open browser pages, take screenshots, or otherwise show visual
-  representations of the dev site during analysis or resolution; the user
-  reviews the running site themselves once the analysis or code change is
-  finished.
+  representations of the dev site in the VS Code UI; this clutters the
+  workspace. The user checks results manually themselves, in any project,
+  not only during analysis or resolution.
 - For substantial user-facing changes, record a concise manual check with
   preconditions, steps, and expected results. Include the affected locales,
   viewport sizes, or edge cases when relevant. Update an existing check
@@ -100,3 +100,7 @@
   Immediately after the `Set-Clipboard` call, read the clipboard back (e.g.
   `Get-Clipboard -Raw`) and confirm it actually contains the report before
   telling the user it was copied; don't just assume the command succeeded.
+- End each report with an explicit indication that it was copied to the
+  clipboard, but only after verifying the copy. Include that indication in
+  the report text copied to the clipboard. If copying or verification fails,
+  report the failure instead of claiming success.
