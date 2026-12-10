@@ -10,6 +10,7 @@ type Props = {
   icon?: string;
   children: ReactNode;
   defaultOpen?: boolean;
+  showIcon?: boolean;
 };
 
 export function CollapsibleItem({
@@ -17,6 +18,7 @@ export function CollapsibleItem({
   icon,
   children,
   defaultOpen = false,
+  showIcon = true,
 }: Props) {
   const [isOpen, setIsOpen] = useState(defaultOpen);
   const contentId = useId();
@@ -32,7 +34,7 @@ export function CollapsibleItem({
           className="w-full text-left flex items-center justify-between gap-3 py-2 px-2 text-lg font-semibold hover:bg-gray-50"
         >
           <span className="flex items-center gap-2">
-            <ProjectIcon icon={icon} />
+            {showIcon && <ProjectIcon icon={icon} />}
             {title}
           </span>
           {isOpen ? (

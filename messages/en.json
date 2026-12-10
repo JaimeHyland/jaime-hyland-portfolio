@@ -47,7 +47,47 @@
   },
   "techsSection": {
     "heading": "Some of the technologies I work with",
+    "groups": {
+      "frontend": "Frontend and mobile",
+      "backend": "Backend, APIs and data",
+      "deployment": "Deployment and tools",
+      "aiDevelopment": "AI-assisted development",
+      "softwareLocalization": "Software localization",
+      "legacy": "Earlier-career experience"
+    },
     "items": {
+      "freelanceTranslation": {
+        "title": "TM & Terminology xchange",
+        "description": "As a freelance translator, I worked with Trados Studio, memoQ, Déjà Vu and other translation tools, including their terminology management systems. I used standard and customized XML files to transfer data between tools. The standard exchange formats are TMX (Translation Memory eXchange) for translation memories and TBX (TermBase eXchange) for terminology data."
+      },
+      "tradosStudio": {
+        "title": "Trados Studio",
+        "description": "At IVU Traffic Technologies, Trados Studio was the translation environment I used most intensively. I worked with its translation memories to reuse existing translations and used MultiTerm to manage multilingual terminology."
+      },
+      "passolo": {
+        "title": "Passolo (.NET automation)",
+        "description": "At IVU Traffic Technologies, I used Passolo to localize user interfaces for public transport software. I used its .NET object model to automate parts of the localization workflow and helped integrate automated UI translation into the nightly build."
+      },
+      "transitTermstar": {
+        "title": "Transit & TermStar",
+        "description": "At IVU Traffic Technologies, I used Transit’s translation memory to reuse existing translations and TermStar to maintain consistent terminology across software and documentation."
+      },
+      "openaiApi": {
+        "title": "OpenAI API",
+        "description": "On TechBuddy, a team hackathon project that helps families with everyday technology problems, I tuned the behaviour of the OpenAI-powered chat and designed and coded the app’s chat structure."
+      },
+      "githubCopilot": {
+        "title": "GitHub Copilot",
+        "description": "I mainly use Copilot in agent mode. For Family Shopper, I used it to implement and test a read-only shopping-list API that uses the app’s existing Django session."
+      },
+      "chatgpt": {
+        "title": "ChatGPT",
+        "description": "I use ChatGPT to compare technical approaches, turn project goals into implementation briefs, and review coding-agent reports before deciding what to change."
+      },
+      "codexVscode": {
+        "title": "Codex in VS Code",
+        "description": "I use Codex in VS Code to inspect repositories, implement focused changes, and run checks. For this portfolio, I asked it to audit the Tech Stack, reviewed its findings, and gave it smaller implementation tasks. I review the diffs and check the site myself before committing."
+      },
       "html5": {
         "title": "HTML5",
         "description": "HTML is the standard markup language used universally to create and structure content on the web. HTML5 is the latest version, adding semantic elements, enhanced graphics support, and improved data and validation features for apps."
@@ -110,7 +150,11 @@
       },
       "mysql": {
         "title": "MySQL",
-        "description": "MySQL is a widely used relational database with convenient desktop tools and straightforward setup. While it can handle most of what I require of it, I prefer PostgreSQL for projects involving a Django backend because it's more fully integrated with the framework."
+        "description": "MySQL is a widely used relational database with convenient desktop tools and straightforward setup. I used it as the database for a desktop application built with Java Swing, letting an admin maintain and update records directly. For web projects with a Django backend, I prefer PostgreSQL because it's more fully integrated with the framework."
+      },
+      "oracle": {
+        "title": "Oracle",
+        "description": "At IVU, I used Oracle to extract resources stored in the database, mainly for ISA applications written in C. I prepared those resources for localization and used the extracts to troubleshoot issues."
       },
       "heroku": {
         "title": "Heroku",
@@ -134,7 +178,7 @@
       },
       "stripe": {
         "title": "Stripe",
-        "description": "Integrated Stripe’s payment API to implement a test checkout flow using webhook-based event handling. Setup was straightforward with the support of clear documentation and a transparent developer dashboard."
+        "description": "I used Stripe in Mellifera, an online shop for beekeepers I built as my final assessment project for my Code Institute diploma. I integrated the Stripe payment API to handle checkout, and found the setup straightforward thanks to clear documentation and a transparent developer dashboard."
       },
       "swagger": {
         "title": "Swagger",

@@ -47,7 +47,47 @@
   },
   "techsSection": {
     "heading": "Einige der Technologien, mit denen ich arbeite",
+    "groups": {
+      "frontend": "Frontend und Mobile",
+      "backend": "Backend, APIs und Daten",
+      "deployment": "Deployment und Tools",
+      "aiDevelopment": "KI-gestützte Entwicklung",
+      "softwareLocalization": "Softwarelokalisierung",
+      "legacy": "Frühere Berufserfahrung"
+    },
     "items": {
+      "freelanceTranslation": {
+        "title": "TM- und Terminologieaustausch",
+        "description": "Als freiberuflicher Übersetzer habe ich mit Trados Studio, memoQ, Déjà Vu und anderen Übersetzungswerkzeugen sowie deren Terminologieverwaltungssystemen gearbeitet. Für den Datenaustausch zwischen den Werkzeugen habe ich standardisierte und angepasste XML-Dateien verwendet. Die Standardformate für den Austausch sind TMX (Translation Memory eXchange) für Übersetzungsspeicher und TBX (TermBase eXchange) für Terminologiedaten."
+      },
+      "tradosStudio": {
+        "title": "Trados Studio",
+        "description": "Bei IVU Traffic Technologies war Trados Studio die Übersetzungsumgebung, die ich am intensivsten genutzt habe. Ich habe mit den Translation Memories gearbeitet, um vorhandene Übersetzungen wiederzuverwenden, und mit MultiTerm mehrsprachige Terminologie verwaltet."
+      },
+      "passolo": {
+        "title": "Passolo (.NET-Automatisierung)",
+        "description": "Bei IVU Traffic Technologies habe ich Passolo eingesetzt, um Benutzeroberflächen für Software im öffentlichen Verkehr zu lokalisieren. Mit dem .NET-Objektmodell habe ich Teile des Lokalisierungsprozesses automatisiert und daran mitgewirkt, die automatisierte Übersetzung der Benutzeroberflächen in den nächtlichen Build zu integrieren."
+      },
+      "transitTermstar": {
+        "title": "Transit & TermStar",
+        "description": "Bei IVU Traffic Technologies habe ich den Translation Memory von Transit genutzt, um vorhandene Übersetzungen wiederzuverwenden, und mit TermStar für eine einheitliche Terminologie in Software und Dokumentation gesorgt."
+      },
+      "openaiApi": {
+        "title": "OpenAI API",
+        "description": "Bei TechBuddy, einem Hackathon-Teamprojekt, das Familien bei alltäglichen Technikproblemen hilft, habe ich das Verhalten des OpenAI-basierten Chats angepasst und die Chatstruktur der Anwendung entworfen und programmiert."
+      },
+      "githubCopilot": {
+        "title": "GitHub Copilot",
+        "description": "Ich nutze Copilot hauptsächlich im Agentenmodus. Für Family Shopper habe ich damit eine API mit reinem Lesezugriff auf Einkaufslisten implementiert und getestet, die die bestehende Django-Sitzung der Anwendung nutzt."
+      },
+      "chatgpt": {
+        "title": "ChatGPT",
+        "description": "Ich nutze ChatGPT, um technische Ansätze zu vergleichen, Projektziele in konkrete Implementierungsaufträge zu übersetzen und Berichte von Coding-Agenten zu prüfen, bevor ich entscheide, was geändert werden soll."
+      },
+      "codexVscode": {
+        "title": "Codex in VS Code",
+        "description": "Ich nutze Codex in VS Code, um Repositories zu untersuchen, gezielte Änderungen umzusetzen und Prüfungen durchzuführen. Für dieses Portfolio habe ich Codex gebeten, den Technologie-Stack zu prüfen, seine Ergebnisse überprüft und ihm kleinere Implementierungsaufgaben gegeben. Vor einem Commit prüfe ich die Änderungen und die Website selbst."
+      },
       "html5": {
         "title": "HTML5",
         "description": "HTML ist die standardisierte Auszeichnungssprache, die allgemein verwendet wird, um Inhalte im Web zu erstellen und zu strukturieren. HTML5 ist die aktuelle Version und ergänzt semantische Elemente, erweiterte Grafikunterstützung sowie verbesserte Daten- und Validierungsfunktionen für Apps."
@@ -110,7 +150,11 @@
       },
       "mysql": {
         "title": "MySQL",
-        "description": "MySQL ist eine weit verbreitete relationale Datenbank mit praktischen Desktop-Tools und unkomplizierter Einrichtung. Auch wenn es die meisten meiner Anforderungen erfüllen kann, bevorzuge ich PostgreSQL für Projekte mit einem Django-Backend, weil es vollständiger in das Framework integriert ist."
+        "description": "MySQL ist eine weit verbreitete relationale Datenbank mit praktischen Desktop-Tools und unkomplizierter Einrichtung. Ich habe es als Datenbank für eine mit Java Swing gebaute Desktop-Anwendung genutzt, mit der ein Administrator Datensätze direkt pflegen und aktualisieren konnte. Für Webprojekte mit einem Django-Backend bevorzuge ich PostgreSQL, weil es vollständiger in das Framework integriert ist."
+      },
+      "oracle": {
+        "title": "Oracle",
+        "description": "Bei IVU habe ich Oracle verwendet, um in der Datenbank gespeicherte Ressourcen zu extrahieren, hauptsächlich für in C geschriebene ISA-Anwendungen. Ich habe diese Ressourcen für die Lokalisierung aufbereitet und die Extrakte zur Fehlersuche genutzt."
       },
       "heroku": {
         "title": "Heroku",
@@ -134,7 +178,7 @@
       },
       "stripe": {
         "title": "Stripe",
-        "description": "Ich habe die Stripe-Zahlungs-API integriert, um einen Test-Checkout-Flow mit webhookbasierter Ereignisverarbeitung umzusetzen. Die Einrichtung war dank klarer Dokumentation und eines transparenten Entwickler-Dashboards unkompliziert."
+        "description": "Ich habe Stripe in Mellifera eingesetzt, einem Online-Shop für Imker, den ich als Abschlussprojekt meines Code-Institute-Diploms gebaut habe. Ich habe die Stripe-Zahlungs-API integriert, um den Checkout abzuwickeln; die Einrichtung war dank klarer Dokumentation und eines transparenten Entwickler-Dashboards unkompliziert."
       },
       "swagger": {
         "title": "Swagger",
